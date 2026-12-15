@@ -1,0 +1,1067 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>oss-mentor — your open-source guide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --ink: #171a2e;
+    --rail: #191d36;
+    --rail-ink: #f5f6ff;
+    --rail-muted: rgba(233, 236, 255, 0.62);
+    --paper: #f3f4f9;
+    --surface: #ffffff;
+    --blue: #2d4ef5;
+    --blue-deep: #1f3bd1;
+    --blue-soft: #eaeeff;
+    --amber: #ffb02e;
+    --green: #0f9468;
+    --muted: #60657f;
+    --line: #e0e3ef;
+    --line-strong: #cfd4e6;
+    --shadow-card: 0 1px 2px rgba(23, 26, 46, 0.05), 0 18px 40px -22px rgba(23, 26, 46, 0.22);
+    --shadow-step: 0 8px 22px -10px rgba(10, 14, 40, 0.55);
+    --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+    --radius-card: 20px;
+    --radius-bubble: 14px;
+    --radius-control: 12px;
+  }
+
+  * { box-sizing: border-box; }
+  html, body { height: 100%; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 15px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  button, input, select, textarea { font: inherit; color: inherit; }
+  button { cursor: pointer; }
+  a { color: var(--blue-deep); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+  a:hover { color: var(--blue); }
+
+  :focus-visible {
+    outline: 2px solid var(--blue);
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+
+  .app {
+    display: grid;
+    grid-template-columns: 316px minmax(0, 1fr);
+    height: 100dvh;
+  }
+
+  /* ── Left rail: identity + the three-step trail ─────────────── */
+  .rail {
+    background: var(--rail);
+    color: var(--rail-ink);
+    padding: 26px 20px 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
+    overflow-y: auto;
+  }
+  .brand { display: flex; align-items: center; gap: 11px; padding: 0 4px; }
+  .brand-mark {
+    width: 36px; height: 36px;
+    border-radius: 11px;
+    background: var(--blue);
+    display: grid; place-items: center;
+    flex: none;
+    box-shadow: 0 6px 16px -6px rgba(45, 78, 245, 0.9);
+  }
+  .brand-mark svg { width: 19px; height: 19px; stroke: #fff; }
+  .brand-name {
+    font-family: "Bricolage Grotesque", "IBM Plex Sans", sans-serif;
+    font-weight: 600;
+    font-size: 18px;
+    letter-spacing: -0.015em;
+    line-height: 1.15;
+  }
+  .brand-sub { font-size: 12.5px; color: var(--rail-muted); line-height: 1.3; }
+
+  .rail-heading {
+    margin: 0 0 10px 4px;
+    font-size: 12.5px;
+    font-weight: 500;
+    color: var(--rail-muted);
+    letter-spacing: 0.01em;
+  }
+
+  .field { display: flex; flex-direction: column; gap: 5px; margin-bottom: 11px; }
+  .field:last-child { margin-bottom: 0; }
+  .field-label { display: flex; align-items: baseline; gap: 6px; font-size: 12.5px; color: var(--rail-muted); }
+  .field-label .opt { font-size: 11.5px; color: rgba(233, 236, 255, 0.4); }
+  .field input {
+    width: 100%;
+    padding: 9px 11px;
+    border-radius: 10px;
+    border: 1px solid rgba(233, 236, 255, 0.16);
+    background: rgba(255, 255, 255, 0.055);
+    color: var(--rail-ink);
+    font-size: 14px;
+    transition: border-color 150ms ease, background-color 150ms ease;
+  }
+  .field input::placeholder { color: rgba(233, 236, 255, 0.34); }
+  .field input:hover { border-color: rgba(233, 236, 255, 0.28); }
+  .field input:focus { border-color: rgba(233, 236, 255, 0.55); background: rgba(255, 255, 255, 0.09); outline: none; box-shadow: 0 0 0 3px rgba(45, 78, 245, 0.35); }
+
+  .steps { display: flex; flex-direction: column; gap: 8px; }
+  .step {
+    position: relative;
+    display: flex;
+    gap: 11px;
+    align-items: flex-start;
+    width: 100%;
+    text-align: left;
+    padding: 11px 12px;
+    border-radius: 13px;
+    border: 1px solid transparent;
+    background: transparent;
+    color: var(--rail-ink);
+    transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease, transform 120ms ease;
+  }
+  .step-icon {
+    flex: none;
+    width: 30px; height: 30px;
+    border-radius: 9px;
+    display: grid; place-items: center;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(233, 236, 255, 0.16);
+    color: var(--rail-ink);
+    transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease;
+  }
+  .step-icon svg { width: 16px; height: 16px; }
+  .step-body { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+  .step-title-row { display: flex; align-items: center; gap: 7px; }
+  .step-title { font-weight: 600; font-size: 14.5px; line-height: 1.35; letter-spacing: -0.005em; }
+  .lead-badge {
+    font-family: "IBM Plex Mono", ui-monospace, monospace;
+    font-size: 9.5px;
+    font-weight: 500;
+    padding: 2px 6px;
+    border-radius: 999px;
+    background: rgba(255, 176, 46, 0.18);
+    color: var(--amber);
+    border: 1px solid rgba(255, 176, 46, 0.3);
+    line-height: 1.2;
+  }
+  .step-desc { font-size: 12.5px; line-height: 1.45; color: var(--rail-muted); }
+  .step[aria-selected="true"] {
+    background: #ffffff;
+    color: var(--ink);
+    box-shadow: var(--shadow-step);
+  }
+  .step[aria-selected="true"] .step-icon { background: var(--blue-soft); border-color: #d7deff; color: var(--blue-deep); }
+  .step[aria-selected="true"] .step-desc { color: var(--muted); }
+  .step[aria-selected="true"] .lead-badge { background: #fff2db; color: #9a6400; border-color: #f6d9a5; }
+  .step:active { transform: scale(0.985); }
+  @media (hover: hover) and (pointer: fine) {
+    .step[aria-selected="false"]:hover { background: rgba(255, 255, 255, 0.06); border-color: rgba(233, 236, 255, 0.12); }
+    .step[aria-selected="false"]:hover .step-icon { border-color: rgba(233, 236, 255, 0.4); }
+  }
+
+  .rail-foot {
+    margin: auto 0 0;
+    padding: 14px 4px 0;
+    border-top: 1px solid rgba(233, 236, 255, 0.1);
+    font-size: 11.5px;
+    line-height: 1.55;
+    color: rgba(233, 236, 255, 0.42);
+  }
+
+  /* ── Main workspace ─────────────────────────────────────────── */
+  .main {
+    display: flex;
+    flex-direction: column;
+    height: 100dvh;
+    min-width: 0;
+    padding: 26px 28px 20px;
+    gap: 16px;
+  }
+  .top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 0 4px;
+  }
+  .stage-kicker {
+    margin: 0 0 4px;
+    font-family: "IBM Plex Mono", ui-monospace, monospace;
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--blue-deep);
+  }
+  .top h1 {
+    margin: 0;
+    font-family: "Bricolage Grotesque", "IBM Plex Sans", sans-serif;
+    font-size: clamp(24px, 2.4vw, 31px);
+    font-weight: 600;
+    letter-spacing: -0.025em;
+    line-height: 1.12;
+  }
+  .stage-desc { margin: 6px 0 0; color: var(--muted); font-size: 14px; max-width: 62ch; }
+  .newchat {
+    flex: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 8px 13px;
+    border-radius: 999px;
+    border: 1px solid var(--line-strong);
+    background: var(--surface);
+    color: var(--ink);
+    font-size: 13px;
+    font-weight: 500;
+    transition: border-color 150ms ease, background-color 150ms ease, color 150ms ease, transform 120ms ease;
+  }
+  .newchat svg { width: 14px; height: 14px; stroke: currentColor; }
+  .newchat:active { transform: scale(0.96); }
+  @media (hover: hover) and (pointer: fine) {
+    .newchat:hover { border-color: var(--blue); color: var(--blue-deep); background: var(--blue-soft); }
+  }
+
+  .top-actions { display: flex; align-items: center; gap: 8px; flex: none; }
+  .paste-btn {
+    padding: 8px 13px;
+    border-radius: 999px;
+    border: 1px solid var(--blue);
+    background: var(--blue);
+    color: #fff;
+    font-size: 13px;
+    font-weight: 500;
+    transition: background-color 150ms ease, border-color 150ms ease, transform 120ms ease;
+  }
+  .paste-btn:active { transform: scale(0.96); }
+  @media (hover: hover) and (pointer: fine) {
+    .paste-btn:hover { background: var(--blue-deep); border-color: var(--blue-deep); }
+  }
+
+  dialog.note-dialog {
+    border: 0;
+    padding: 0;
+    width: min(600px, calc(100vw - 28px));
+    max-height: calc(100dvh - 40px);
+    border-radius: 18px;
+    background: var(--surface);
+    color: var(--ink);
+    box-shadow: 0 30px 70px -20px rgba(23, 26, 46, 0.5);
+    transition: opacity 180ms ease, transform 180ms var(--ease-out);
+    @starting-style { opacity: 0; transform: translateY(8px) scale(0.98); }
+  }
+  dialog.note-dialog::backdrop { background: rgba(20, 24, 48, 0.45); }
+  .note-form { padding: 22px 22px 18px; display: flex; flex-direction: column; gap: 14px; }
+  .note-form h2 {
+    margin: 0;
+    font-family: "Bricolage Grotesque", "IBM Plex Sans", sans-serif;
+    font-size: 21px;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+  }
+  .note-form > p { margin: -6px 0 0; color: var(--muted); font-size: 13.5px; line-height: 1.5; }
+  .note-field { display: flex; flex-direction: column; gap: 5px; font-size: 12.5px; color: var(--muted); font-weight: 500; }
+  .note-field .opt { font-weight: 400; color: #9a9fb5; }
+  .note-field input, .note-field textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid var(--line-strong);
+    border-radius: 11px;
+    background: #fbfbfe;
+    color: var(--ink);
+    font-size: 14px;
+    line-height: 1.5;
+    transition: border-color 150ms ease, box-shadow 150ms ease;
+  }
+  .note-field textarea { resize: vertical; min-height: 150px; font-family: inherit; }
+  .note-field input::placeholder, .note-field textarea::placeholder { color: #9a9fb5; }
+  .note-field input:focus, .note-field textarea:focus { outline: none; border-color: var(--blue); box-shadow: 0 0 0 3px rgba(45, 78, 245, 0.14); }
+  .dialog-error { margin: -4px 0 0; color: #b42318; font-size: 13px; min-height: 1em; display: none; }
+  .dialog-error.show { display: block; }
+  .dialog-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 2px; }
+  .btn-ghost, .btn-primary {
+    padding: 9px 15px;
+    border-radius: 10px;
+    font-size: 13.5px;
+    font-weight: 500;
+    transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease, transform 120ms ease, opacity 150ms ease;
+  }
+  .btn-ghost { background: var(--surface); border: 1px solid var(--line-strong); color: var(--ink); }
+  .btn-primary { background: var(--blue); border: 1px solid var(--blue); color: #fff; }
+  .btn-ghost:active, .btn-primary:active { transform: scale(0.97); }
+  .btn-primary:disabled { opacity: 0.55; cursor: default; }
+  @media (hover: hover) and (pointer: fine) {
+    .btn-ghost:hover { border-color: var(--blue); color: var(--blue-deep); background: var(--blue-soft); }
+    .btn-primary:not(:disabled):hover { background: var(--blue-deep); border-color: var(--blue-deep); }
+  }
+
+  .chat-card {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-card);
+    overflow: hidden;
+  }
+  .chat {
+    flex: 1;
+    overflow-y: auto;
+    padding: 26px 26px 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    scroll-behavior: smooth;
+  }
+
+  /* Empty state */
+  .empty {
+    margin: auto;
+    max-width: 460px;
+    text-align: center;
+    padding: 24px 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+  .empty-mark {
+    width: 44px; height: 44px;
+    border-radius: 14px;
+    background: var(--blue-soft);
+    color: var(--blue-deep);
+    display: grid; place-items: center;
+    margin-bottom: 4px;
+  }
+  .empty-mark svg { width: 22px; height: 22px; stroke: currentColor; }
+  .empty h2 {
+    margin: 0;
+    font-family: "Bricolage Grotesque", "IBM Plex Sans", sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: -0.015em;
+  }
+  .empty p { margin: 0; color: var(--muted); font-size: 14px; }
+  .suggestions { display: flex; flex-direction: column; gap: 8px; width: 100%; margin-top: 14px; }
+  .suggestion {
+    padding: 10px 14px;
+    border-radius: var(--radius-control);
+    border: 1px solid var(--line);
+    background: #fbfbfe;
+    text-align: left;
+    font-size: 13.5px;
+    color: var(--ink);
+    line-height: 1.45;
+    transition: border-color 150ms ease, background-color 150ms ease, transform 120ms ease;
+  }
+  .suggestion:active { transform: scale(0.985); }
+  @media (hover: hover) and (pointer: fine) {
+    .suggestion:hover { border-color: var(--blue); background: var(--blue-soft); }
+  }
+
+  /* Messages */
+  .turn {
+    display: flex;
+    gap: 11px;
+    max-width: 94%;
+    transition: opacity 200ms ease, transform 200ms var(--ease-out);
+    @starting-style { opacity: 0; transform: translateY(6px); }
+  }
+  .turn.assistant { align-self: flex-start; }
+  .turn.user { align-self: flex-end; }
+  .avatar {
+    flex: none;
+    width: 28px; height: 28px;
+    margin-top: 1px;
+    border-radius: 9px;
+    background: var(--blue-soft);
+    color: var(--blue-deep);
+    display: grid; place-items: center;
+  }
+  .avatar svg { width: 15px; height: 15px; stroke: currentColor; }
+  .msg-col { min-width: 0; display: flex; flex-direction: column; }
+  .turn.user .bubble {
+    background: var(--ink);
+    color: #fff;
+    padding: 10px 14px;
+    border-radius: var(--radius-bubble) var(--radius-bubble) 4px var(--radius-bubble);
+    font-size: 14.5px;
+    line-height: 1.55;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+  .turn.assistant .bubble {
+    font-size: 14.5px;
+    line-height: 1.62;
+    color: var(--ink);
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  .bubble.md > :first-child { margin-top: 0; }
+  .bubble.md > :last-child { margin-bottom: 0; }
+  .bubble.md p { margin: 0 0 10px; }
+  .bubble.md h3, .bubble.md h4 {
+    margin: 16px 0 6px;
+    font-family: "Bricolage Grotesque", "IBM Plex Sans", sans-serif;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    line-height: 1.3;
+  }
+  .bubble.md h3 { font-size: 16.5px; }
+  .bubble.md h4 { font-size: 15px; }
+  .bubble.md ul, .bubble.md ol { margin: 4px 0 10px; padding-left: 20px; }
+  .bubble.md li { margin: 3px 0; }
+  .bubble.md li::marker { color: var(--muted); }
+  .bubble.md strong { font-weight: 600; }
+  .bubble.md code {
+    font-family: "IBM Plex Mono", ui-monospace, monospace;
+    font-size: 0.88em;
+    background: #f0f2fa;
+    padding: 1px 4px;
+    border-radius: 4px;
+  }
+  .bubble.md blockquote {
+    margin: 8px 0;
+    padding: 2px 0 2px 12px;
+    border-left: 2px solid var(--amber);
+    color: #3c4158;
+  }
+  .bubble.md hr { border: 0; border-top: 1px solid var(--line); margin: 14px 0; }
+  .route {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 4px;
+    font-family: "IBM Plex Mono", ui-monospace, monospace;
+    font-size: 11px;
+    color: var(--muted);
+  }
+  .route svg { width: 12px; height: 12px; stroke: currentColor; flex: none; }
+  .typing { display: inline-flex; gap: 4px; align-items: center; padding: 4px 0; }
+  .typing span {
+    width: 5px; height: 5px; border-radius: 50%;
+    background: var(--muted);
+    opacity: 0.45;
+    animation: blink 1.1s infinite ease-in-out;
+  }
+  .typing span:nth-child(2) { animation-delay: 0.15s; }
+  .typing span:nth-child(3) { animation-delay: 0.3s; }
+  @keyframes blink { 0%, 80%, 100% { opacity: 0.3; } 40% { opacity: 1; } }
+
+  /* Composer */
+  .composer-wrap { padding: 0 4px; }
+  .composer {
+    display: flex;
+    align-items: flex-end;
+    gap: 8px;
+    background: var(--surface);
+    border: 1px solid var(--line-strong);
+    border-radius: 16px;
+    padding: 7px 7px 7px 14px;
+    box-shadow: 0 1px 2px rgba(23, 26, 46, 0.04), 0 10px 26px -18px rgba(23, 26, 46, 0.3);
+    transition: border-color 150ms ease, box-shadow 150ms ease;
+  }
+  .composer:focus-within { border-color: var(--blue); box-shadow: 0 0 0 3px rgba(45, 78, 245, 0.14), 0 10px 26px -18px rgba(23, 26, 46, 0.3); }
+  .composer textarea {
+    flex: 1;
+    border: 0;
+    outline: none;
+    resize: none;
+    background: transparent;
+    padding: 8px 0;
+    max-height: 160px;
+    line-height: 1.5;
+    font-size: 14.5px;
+  }
+  .composer textarea::placeholder { color: #9a9fb5; }
+  .send {
+    flex: none;
+    width: 38px; height: 38px;
+    border-radius: 11px;
+    border: 0;
+    background: var(--blue);
+    color: #fff;
+    display: grid; place-items: center;
+    transition: background-color 150ms ease, transform 120ms ease, opacity 150ms ease;
+  }
+  .send svg { width: 17px; height: 17px; stroke: currentColor; }
+  .send:active { transform: scale(0.96); }
+  .send:disabled { opacity: 0.45; cursor: default; }
+  @media (hover: hover) and (pointer: fine) {
+    .send:not(:disabled):hover { background: var(--blue-deep); }
+  }
+  .hint {
+    margin: 8px 2px 0;
+    font-size: 12px;
+    color: #8d92a8;
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .hint kbd {
+    font-family: "IBM Plex Mono", ui-monospace, monospace;
+    font-size: 11px;
+    background: #e9ebf4;
+    border-radius: 5px;
+    padding: 1px 5px;
+    color: #5a6078;
+  }
+
+  /* ── Responsive ─────────────────────────────────────────────── */
+  @media (max-width: 920px) {
+    .app { display: block; height: auto; min-height: 100dvh; }
+    .rail { padding: 20px 16px 18px; gap: 18px; overflow: visible; }
+    .brand-sub { display: none; }
+    .rail > section.you { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .rail > section.you .rail-heading { grid-column: 1 / -1; margin-bottom: 0; }
+    .rail > section.you .field { margin-bottom: 0; }
+    .trail .steps { flex-direction: row; overflow-x: auto; gap: 8px; padding-bottom: 2px; }
+    .step { min-width: 220px; flex: 1 0 auto; }
+    .step + .step::before { display: none; }
+    .step-desc { display: none; }
+    .rail-foot { display: none; }
+    .main { height: auto; padding: 18px 12px 14px; gap: 12px; }
+    .top { align-items: center; }
+    .stage-desc { font-size: 13.5px; }
+    .newchat span, .paste-btn span { display: none; }
+    .newchat { padding: 9px; }
+    .paste-btn { padding: 9px 12px; }
+    .paste-btn::before {
+      content: "";
+      display: inline-block;
+      width: 15px; height: 15px;
+      vertical-align: -2px;
+      background: currentColor;
+      -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 4h8a1 1 0 011 1v1h2a1 1 0 011 1v13a1 1 0 01-1 1H5a1 1 0 01-1-1V7a1 1 0 011-1h2V5a1 1 0 011-1z'/%3E%3Cpath d='M8 11h8M8 15h5'/%3E%3C/svg%3E") center / contain no-repeat;
+      mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 4h8a1 1 0 011 1v1h2a1 1 0 011 1v13a1 1 0 01-1 1H5a1 1 0 01-1-1V7a1 1 0 011-1h2V5a1 1 0 011-1z'/%3E%3Cpath d='M8 11h8M8 15h5'/%3E%3C/svg%3E") center / contain no-repeat;
+    }
+    .chat-card { min-height: 58dvh; }
+    .chat { padding: 18px 14px 16px; gap: 16px; }
+    .turn { max-width: 100%; }
+    .composer-wrap { position: sticky; bottom: 8px; }
+    .hint { display: none; }
+  }
+  @media (max-width: 480px) {
+    .rail > section.you { grid-template-columns: 1fr; }
+    .top h1 { font-size: 23px; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      scroll-behavior: auto !important;
+    }
+    .turn { transition: opacity 150ms ease; }
+    .turn { @starting-style { opacity: 0; } }
+  }
+</style>
+</head>
+<body>
+<div class="app">
+  <aside class="rail">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="6" cy="5" r="2.2"/><circle cx="6" cy="19" r="2.2"/><circle cx="18" cy="9" r="2.2"/>
+          <path d="M6 7.2v9.6M18 11.2c0 3.4-3.2 4.3-7.8 4.6"/>
+        </svg>
+      </div>
+      <div>
+        <div class="brand-name">oss-mentor</div>
+        <div class="brand-sub">Your open-source guide</div>
+      </div>
+    </div>
+
+    <section class="you" aria-label="About you">
+      <h2 class="rail-heading">About you</h2>
+      <label class="field">
+        <span class="field-label">Your name</span>
+        <input id="user_id" name="user_id" autocomplete="nickname" placeholder="krrish" />
+      </label>
+      <label class="field">
+        <span class="field-label">GitHub username <span class="opt">optional</span></span>
+        <input id="github" name="github" autocomplete="off" spellcheck="false" placeholder="krrish-sehgal" />
+      </label>
+    </section>
+
+    <nav class="trail" aria-label="Choose an agent">
+      <h2 class="rail-heading">Agents</h2>
+      <div class="steps" role="tablist" aria-label="Agents" aria-orientation="vertical">
+        <button class="step" type="button" role="tab" data-agent="mentor" aria-selected="true">
+          <span class="step-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5 5-2z"/></svg>
+          </span>
+          <span class="step-body">
+            <span class="step-title-row"><span class="step-title">Mentor</span><span class="lead-badge">Lead</span></span>
+            <span class="step-desc">Anything you're stuck on.</span>
+          </span>
+        </button>
+        <button class="step" type="button" role="tab" data-agent="org_finder" aria-selected="false">
+          <span class="step-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4M11 8v6M8 11h6"/></svg>
+          </span>
+          <span class="step-body">
+            <span class="step-title">Org Finder</span>
+            <span class="step-desc">Best org + first issues.</span>
+          </span>
+        </button>
+        <button class="step" type="button" role="tab" data-agent="proposal" aria-selected="false">
+          <span class="step-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3.5h7l4 4V20a1 1 0 01-1 1H7a1 1 0 01-1-1V4.5a1 1 0 011-1z"/><path d="M14 3.5V8h4M9.5 12.5h5M9.5 16h5"/></svg>
+          </span>
+          <span class="step-body">
+            <span class="step-title">Proposal Writer</span>
+            <span class="step-desc">Draft with full context.</span>
+          </span>
+        </button>
+      </div>
+    </nav>
+
+    <p class="rail-foot">The lead mentor hands off to a specialist when it helps. Answers use public GSoC archive data and live GitHub activity; your notes live in one markdown file.</p>
+  </aside>
+
+  <main class="main">
+    <header class="top">
+      <div>
+        <p class="stage-kicker" id="stageKicker">Mentor</p>
+        <h1 id="stageTitle">What are you stuck on?</h1>
+        <p class="stage-desc" id="stageDesc"></p>
+      </div>
+      <div class="top-actions">
+        <button class="paste-btn" id="openNotes" type="button" title="Paste meeting notes or call notes into memory">
+          <span>Paste notes</span>
+        </button>
+        <button class="newchat" id="newchat" type="button" title="Start a new chat">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 5v14M5 12h14"/>
+          </svg>
+          <span>New chat</span>
+        </button>
+      </div>
+    </header>
+
+    <section class="chat-card">
+      <div class="chat" id="chat" role="log" aria-live="polite" aria-label="Conversation"></div>
+      <div class="composer-wrap">
+        <form class="composer" id="form">
+          <textarea id="input" rows="1" placeholder="Tell me what you're stuck on..." aria-label="Message"></textarea>
+          <button class="send" id="send" type="submit" aria-label="Send message">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 19V5M6 11l6-6 6 6"/>
+            </svg>
+          </button>
+        </form>
+        <p class="hint"><span><kbd>Enter</kbd> to send</span><span><kbd>Shift</kbd> + <kbd>Enter</kbd> for a new line</span></p>
+      </div>
+    </section>
+  </main>
+</div>
+
+<dialog class="note-dialog" id="noteDialog" aria-labelledby="noteDialogTitle">
+  <form class="note-form" id="noteForm">
+    <h2 id="noteDialogTitle">Paste notes into memory</h2>
+    <p>Meeting notes, call notes, a study log, or what you worked on. I save the raw note and fold the important bits (facts, people, blockers, next tasks) into your memory.</p>
+    <label class="note-field">Title <span class="opt">(optional)</span>
+      <input id="noteTitle" name="title" placeholder="Call with Priya, 15 Dec" autocomplete="off" />
+    </label>
+    <label class="note-field">Notes
+      <textarea id="noteContent" name="content" placeholder="Paste your notes here..." spellcheck="true"></textarea>
+    </label>
+    <p class="dialog-error" id="noteError" role="alert"></p>
+    <div class="dialog-actions">
+      <button class="btn-ghost" type="button" id="noteCancel">Cancel</button>
+      <button class="btn-primary" type="submit" id="noteSave">Save to memory</button>
+    </div>
+  </form>
+</dialog>
+
+<script>
+const $ = (id) => document.getElementById(id);
+
+const AGENTS = {
+  mentor: {
+    name: "Mentor",
+    role: "Lead mentor",
+    title: "What are you stuck on?",
+    desc: "Your lead mentor for anything open source — issues, PRs, maintainers, programs, or planning. Hands off to a specialist when that helps.",
+    placeholder: "e.g. I'm stuck on how to respond to a maintainer's review on my PR.",
+    welcomeTitle: "Ask your mentor anything",
+    welcomeText: "Reviews, maintainers, programs, choosing an org, outreach — start wherever you're blocked. I'll bring in a specialist if it helps.",
+    suggestions: [
+      "I'm stuck on how to respond to a maintainer's review on my PR.",
+      "Which program fits me better: GSoC, LFX, or Summer of Bitcoin?",
+      "How do I reach out to GSoC alumni from an org I like?"
+    ],
+  },
+  org_finder: {
+    name: "Org Finder",
+    role: "Specialist",
+    title: "Find your org and first issue",
+    desc: "Share your skills and interests. I'll match you with active GSoC orgs, show the live numbers, and hand you a starter issue.",
+    placeholder: "e.g. I'm a beginner. I know Python and a little JS, interested in AI tools.",
+    welcomeTitle: "Start with what you know",
+    welcomeText: "Share your languages, interests, or paste your GitHub username above. I'll rank orgs by fit and real activity.",
+    suggestions: [
+      "I'm a beginner and I know Python. Which orgs should I look at?",
+      "I know JavaScript and TypeScript. Find active orgs with starter issues.",
+      "I'm comfortable with Go and Kubernetes and want a cloud-native org."
+    ],
+  },
+  proposal: {
+    name: "Proposal Writer",
+    role: "Specialist",
+    title: "Turn your idea into a proposal",
+    desc: "I carry all the context — the guide, the org's GSoC history, and recent alumni to ask — so your draft is specific and realistic.",
+    placeholder: "e.g. Help me plan a GSoC proposal for SymPy this month.",
+    welcomeTitle: "Write a proposal that stands out",
+    welcomeText: "Give me the org and your rough idea. I'll lay out the structure, timeline, who to ask, and what to fix first.",
+    suggestions: [
+      "Help me plan my GSoC proposal for SymPy this month.",
+      "I have an idea for CNCF. How should I structure the proposal?",
+      "Critique my proposal timeline for Django."
+    ],
+  },
+};
+
+const store = {
+  get(k, d) { try { return localStorage.getItem("ossm_" + k) || d; } catch { return d; } },
+  set(k, v) { try { localStorage.setItem("ossm_" + k, v); } catch {} },
+};
+
+let agent = store.get("agent", "mentor");
+if (!AGENTS[agent]) agent = "mentor";
+let history = [];
+let busy = false;
+
+$("user_id").value = store.get("user_id", "");
+$("github").value = store.get("github", "");
+["user_id", "github"].forEach((id) =>
+  $(id).addEventListener("input", () => store.set(id, $(id).value))
+);
+
+// ── Markdown → safe HTML ────────────────────────────────────────
+function esc(s) {
+  return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+}
+function inline(s) {
+  let h = esc(s);
+  h = h.replace(/`([^`]+)`/g, "<code>$1</code>");
+  h = h.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
+  h = h.replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener noreferrer">$1</a>');
+  h = h.replace(/(^|\s)(https?:\/\/[^\s<]+)/g, '$1<a href="$2" target="_blank" rel="noopener noreferrer">$2</a>');
+  return h;
+}
+function md(src) {
+  const lines = String(src || "").replace(/\r\n/g, "\n").split("\n");
+  const out = [];
+  let list = null;
+  let para = [];
+  const flushPara = () => { if (para.length) { out.push("<p>" + para.map(inline).join("<br>") + "</p>"); para = []; } };
+  const closeList = () => { if (list) { out.push(`</${list}>`); list = null; } };
+  for (const raw of lines) {
+    const line = raw.trimEnd();
+    if (!line.trim()) { flushPara(); closeList(); continue; }
+    if (/^\s*```/.test(line)) { flushPara(); closeList(); continue; }
+    let m;
+    if ((m = line.match(/^(#{1,4})\s+(.*)$/))) {
+      flushPara(); closeList();
+      const tag = m[1].length <= 2 ? "h3" : "h4";
+      out.push(`<${tag}>${inline(m[2])}</${tag}>`);
+      continue;
+    }
+    if (/^\s*(---+|___+)\s*$/.test(line)) { flushPara(); closeList(); out.push("<hr>"); continue; }
+    if ((m = line.match(/^\s*>\s?(.*)$/))) {
+      flushPara(); closeList();
+      out.push(`<blockquote>${inline(m[1])}</blockquote>`);
+      continue;
+    }
+    if ((m = line.match(/^\s*[-*+]\s+(.*)$/))) {
+      flushPara();
+      if (list !== "ul") { closeList(); out.push("<ul>"); list = "ul"; }
+      out.push(`<li>${inline(m[1])}</li>`);
+      continue;
+    }
+    if ((m = line.match(/^\s*\d+[.)]\s+(.*)$/))) {
+      flushPara();
+      if (list !== "ol") { closeList(); out.push("<ol>"); list = "ol"; }
+      out.push(`<li>${inline(m[1])}</li>`);
+      continue;
+    }
+    closeList();
+    para.push(line);
+  }
+  flushPara(); closeList();
+  return out.join("");
+}
+
+// ── Rendering ───────────────────────────────────────────────────
+const BRANCH_SVG = `<svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="5" r="2.2"/><circle cx="6" cy="19" r="2.2"/><circle cx="18" cy="9" r="2.2"/><path d="M6 7.2v9.6M18 11.2c0 3.4-3.2 4.3-7.8 4.6"/></svg>`;
+
+function scrollChat() {
+  const chat = $("chat");
+  chat.scrollTop = chat.scrollHeight;
+}
+
+function applyAgentUI() {
+  const cfg = AGENTS[agent];
+  $("stageKicker").textContent = cfg.role;
+  $("stageTitle").textContent = cfg.title;
+  $("stageDesc").textContent = cfg.desc;
+  $("input").placeholder = cfg.placeholder;
+  document.querySelectorAll(".step").forEach((b) => {
+    b.setAttribute("aria-selected", String(b.dataset.agent === agent));
+    b.tabIndex = b.dataset.agent === agent ? 0 : -1;
+  });
+}
+
+function renderShell() {
+  const chat = $("chat");
+  chat.innerHTML = "";
+  if (history.length === 0) {
+    const cfg = AGENTS[agent];
+    const empty = document.createElement("div");
+    empty.className = "empty";
+    empty.innerHTML = `
+      <div class="empty-mark" aria-hidden="true">${BRANCH_SVG}</div>
+      <h2>${cfg.welcomeTitle}</h2>
+      <p>${cfg.welcomeText}</p>
+      <div class="suggestions"></div>`;
+    const box = empty.querySelector(".suggestions");
+    cfg.suggestions.forEach((text) => {
+      const b = document.createElement("button");
+      b.type = "button";
+      b.className = "suggestion";
+      b.textContent = text;
+      b.addEventListener("click", () => { $("input").value = text; autoGrow(); $("form").requestSubmit(); });
+      box.appendChild(b);
+    });
+    chat.appendChild(empty);
+  }
+  for (const item of history) appendMessageEl(item.role, item.content, item);
+}
+
+function appendMessageEl(role, content, meta = {}) {
+  const chat = $("chat");
+  const empty = chat.querySelector(".empty");
+  if (empty) empty.remove();
+  const row = document.createElement("div");
+  row.className = "turn " + role;
+  if (role === "assistant") {
+    row.innerHTML = `<div class="avatar" aria-hidden="true">${BRANCH_SVG}</div><div class="msg-col"><div class="bubble md"></div></div>`;
+    const col = row.querySelector(".msg-col");
+    if (meta.routed_from && meta.agent_used && meta.routed_from !== meta.agent_used) {
+      const from = (AGENTS[meta.routed_from] || {}).name || meta.routed_from;
+      const to = (AGENTS[meta.agent_used] || {}).name || meta.agent_used;
+      const route = document.createElement("div");
+      route.className = "route";
+      route.innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6v7a3 3 0 003 3h11M15 12l4 4-4 4"/></svg><span></span>`;
+      route.querySelector("span").textContent = `${from} handed off to ${to}`;
+      col.appendChild(route);
+    }
+    row.querySelector(".bubble").innerHTML = md(content);
+  } else {
+    row.innerHTML = `<div class="bubble"></div>`;
+    row.querySelector(".bubble").textContent = content;
+  }
+  chat.appendChild(row);
+  scrollChat();
+  return row;
+}
+
+function appendThinking() {
+  const chat = $("chat");
+  const empty = chat.querySelector(".empty");
+  if (empty) empty.remove();
+  const row = document.createElement("div");
+  row.className = "turn assistant";
+  row.setAttribute("aria-label", "Assistant is thinking");
+  row.innerHTML = `<div class="avatar" aria-hidden="true">${BRANCH_SVG}</div>
+    <div class="bubble"><span class="typing" aria-hidden="true"><span></span><span></span><span></span></span></div>`;
+  chat.appendChild(row);
+  scrollChat();
+  return row;
+}
+
+// ── Agent switching (role="tablist") ───────────────────────────
+function selectAgent(next) {
+  if (!AGENTS[next] || next === agent) return;
+  agent = next;
+  store.set("agent", agent);
+  applyAgentUI();
+  renderShell();
+  $("chat").scrollTop = 0;
+}
+
+document.querySelectorAll(".step").forEach((btn) => {
+  btn.addEventListener("click", () => selectAgent(btn.dataset.agent));
+  btn.addEventListener("keydown", (e) => {
+    const keys = ["ArrowDown", "ArrowRight", "ArrowUp", "ArrowLeft", "Home", "End"];
+    if (!keys.includes(e.key)) return;
+    e.preventDefault();
+    const tabs = [...document.querySelectorAll(".step")];
+    const i = tabs.indexOf(btn);
+    let next = i;
+    if (e.key === "ArrowDown" || e.key === "ArrowRight") next = (i + 1) % tabs.length;
+    if (e.key === "ArrowUp" || e.key === "ArrowLeft") next = (i - 1 + tabs.length) % tabs.length;
+    if (e.key === "Home") next = 0;
+    if (e.key === "End") next = tabs.length - 1;
+    tabs[next].focus();
+    selectAgent(tabs[next].dataset.agent);
+  });
+});
+
+// ── Composer ────────────────────────────────────────────────────
+const input = $("input");
+function autoGrow() {
+  input.style.height = "auto";
+  input.style.height = Math.min(input.scrollHeight, 160) + "px";
+}
+input.addEventListener("input", autoGrow);
+input.addEventListener("keydown", (e) => {
+  if (e.key === "Enter" && !e.shiftKey && !e.isComposing) {
+    e.preventDefault();
+    $("form").requestSubmit();
+  }
+});
+
+$("newchat").addEventListener("click", () => {
+  if (busy) return;
+  history = [];
+  renderShell();
+  input.focus();
+});
+
+$("form").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  if (busy) return;
+  const text = input.value.trim();
+  if (!text) return;
+
+  input.value = "";
+  autoGrow();
+  busy = true;
+  $("send").disabled = true;
+
+  history.push({ role: "user", content: text });
+  appendMessageEl("user", text);
+  const thinking = appendThinking();
+
+  const payload = {
+    user_id: $("user_id").value.trim() || "anon",
+    github: $("github").value.trim(),
+    agent,
+    message: text,
+    history: history.slice(0, -1).slice(-8).map(({ role, content }) => ({ role, content })),
+  };
+
+  try {
+    const res = await fetch("/api/chat", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(payload),
+    });
+    let data = {};
+    try { data = await res.json(); } catch {}
+    const reply = data.reply || data.detail || "Something went wrong. Try sending that again.";
+    thinking.remove();
+    const meta = { agent_used: data.agent_used, routed_from: data.routed_from };
+    history.push({ role: "assistant", content: reply, ...meta });
+    appendMessageEl("assistant", reply, meta);
+  } catch (err) {
+    thinking.remove();
+    appendMessageEl("assistant", "I couldn't reach the server. Check that the app is running and try again.");
+  } finally {
+    busy = false;
+    $("send").disabled = false;
+    input.focus();
+  }
+});
+
+// ── Paste notes → memory ────────────────────────────────────────
+const noteDialog = $("noteDialog");
+$("openNotes").addEventListener("click", () => {
+  $("noteError").classList.remove("show");
+  noteDialog.showModal();
+  $("noteTitle").focus();
+});
+$("noteCancel").addEventListener("click", () => noteDialog.close());
+noteDialog.addEventListener("click", (e) => {
+  if (e.target === noteDialog) noteDialog.close();
+});
+
+$("noteForm").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const content = $("noteContent").value.trim();
+  const title = $("noteTitle").value.trim();
+  const errorEl = $("noteError");
+  errorEl.classList.remove("show");
+  if (!content) {
+    errorEl.textContent = "Paste some notes first.";
+    errorEl.classList.add("show");
+    return;
+  }
+  const saveBtn = $("noteSave");
+  saveBtn.disabled = true;
+  const previousLabel = saveBtn.textContent;
+  saveBtn.textContent = "Saving\u2026";
+  try {
+    const res = await fetch("/api/notes", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        user_id: $("user_id").value.trim() || "anon",
+        github: $("github").value.trim(),
+        title,
+        content,
+      }),
+    });
+    let data = {};
+    try { data = await res.json(); } catch {}
+    if (!res.ok) throw new Error(data.detail || "Could not save the note.");
+    noteDialog.close();
+    $("noteForm").reset();
+    const applied = data.applied || {};
+    const parts = [];
+    if (data.summary) parts.push(data.summary);
+    if (applied.tasks_added && applied.tasks_added.length) {
+      parts.push("**Tasks added**\n" + applied.tasks_added.map((t) => `- [ ] ${t}`).join("\n"));
+    }
+    if (applied.tasks_updated && applied.tasks_updated.length) {
+      parts.push("**Tasks updated**\n" + applied.tasks_updated.map((t) => `- ${t}`).join("\n"));
+    }
+    if (applied.facts && applied.facts.length) {
+      parts.push("**Also noted:** " + applied.facts.join(", ") + ".");
+    }
+    if (!parts.length) parts.push("Saved the note to your memory.");
+    const text = "**Note saved to memory.**\n\n" + parts.join("\n\n");
+    history.push({ role: "assistant", content: text });
+    appendMessageEl("assistant", text, {});
+    input.focus();
+  } catch (err) {
+    errorEl.textContent = err.message || "Could not save the note. Try again.";
+    errorEl.classList.add("show");
+  } finally {
+    saveBtn.disabled = false;
+    saveBtn.textContent = previousLabel;
+  }
+});
+
+// ── Boot ────────────────────────────────────────────────────────
+applyAgentUI();
+renderShell();
+autoGrow();
+</script>
+</body>
+</html>

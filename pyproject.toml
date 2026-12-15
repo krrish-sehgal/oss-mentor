@@ -1,0 +1,15 @@
+[project]
+name = "oss-mentor"
+version = "0.1.0"
+description = "Open-source mentor agent for students (v0)"
+requires-python = ">=3.12"
+dependencies = [
+  "fastapi>=0.116",
+  "uvicorn[standard]>=0.35",
+  "openai>=1,<4",
+  "httpx>=0.28",
+  "python-dotenv>=1.0",
+]
+
+[tool.setuptools]
+packages = ["app"]

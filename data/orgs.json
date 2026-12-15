@@ -1,0 +1,4117 @@
+[
+  {
+    "name": "Python Software Foundation",
+    "gsoc_slug": "python-software-foundation",
+    "github": "python",
+    "bucket": "python-ai",
+    "tagline": "A programming language used for science & more",
+    "website": "https://python-gsoc.org/",
+    "tech_tags": [
+      "javascript",
+      "python"
+    ],
+    "topic_tags": [
+      "Backup",
+      "compiler",
+      "modeling",
+      "security",
+      "visualization"
+    ],
+    "gsoc_years": [
+      2024,
+      2025,
+      2026
+    ],
+    "projects_latest_year": 2026,
+    "recent_projects": [
+      "Open World Holidays Framework Generate l10n file on per locale basis",
+      "MNE-Python: Building a Bidirectional Event System for Evoked and Source Space Interactivity",
+      "Optimizing FURY\u2019s Documentation Pipeline & Website Architecture",
+      "Modernizing the EGI MFF Reader for MNE Python via mffpy Integration",
+      "Build a Vibe Coding Agent in Python for Creating Games",
+      "OWHF: Enhancing Indian Holidays: National and Subdivision Accuracy with Comprehensive Localization"
+    ],
+    "alumni_recent": 59,
+    "github_stats": {
+      "fetched_at": "2026-12-15T07:01:55.925326+00:00",
+      "public_repos": 100,
+      "active_repos_30d": 50,
+      "active_repos_90d": 58,
+      "total_stars": 122097,
+      "open_issues": 12285,
+      "languages": [
+        "Python",
+        "HTML",
+        "Makefile",
+        "reStructuredText",
+        "Astro",
+        "Hurl"
+      ],
+      "last_push": "2026-12-15T06:29:53+00:00",
+      "good_first_issues_open": 770,
+      "merged_prs_90d": 5378,
+      "starter_issues": [
+        {
+          "title": "Translate `reference/import.po`",
+          "url": "https://github.com/python/python-docs-es/issues/3843",
+          "repo": "python/python-docs-es",
+          "created_at": "2026-02-26T23:36:36Z",
+          "comments": 3,
+          "labels": [
+            "good first issue",
+            "3.14"
+          ]
+        },
+        {
+          "title": "Translate `reference/executionmodel.po`",
+          "url": "https://github.com/python/python-docs-es/issues/3842",
+          "repo": "python/python-docs-es",
+          "created_at": "2026-02-26T23:36:30Z",
+          "comments": 3,
+          "labels": [
+            "good first issue",
+            "3.14"
+          ]
+        },
+        {
+          "title": "Translate `reference/expressions.po`",
+          "url": "https://github.com/python/python-docs-es/issues/3840",
+          "repo": "python/python-docs-es",
+          "created_at": "2026-02-26T23:36:17Z",
+          "comments": 1,
+          "labels": [
+            "good first issue",
+            "3.14"
+          ]
+        },
+        {
+          "title": "Translate `reference/compound_stmts.po`",
+          "url": "https://github.com/python/python-docs-es/issues/3838",
+          "repo": "python/python-docs-es",
+          "created_at": "2026-02-26T23:36:04Z",
+          "comments": 2,
+          "labels": [
+            "good first issue",
+            "3.14"
+          ]
+        },
+        {
+          "title": "Translate `reference/grammar.po`",
+          "url": "https://github.com/python/python-docs-es/issues/3837",
+          "repo": "python/python-docs-es",
+          "created_at": "2026-02-26T23:35:58Z",
+          "comments": 1,
+          "labels": [
+            "good first issue",
+            "3.14"
+          ]
+        },
+        {
+          "title": "Translate `c-api/float.po`",
+          "url": "https://github.com/python/python-docs-es/issues/3834",
+          "repo": "python/python-docs-es",
+          "created_at": "2026-02-26T23:35:39Z",
+          "comments": 1,
+          "labels": [
+            "good first issue",
+            "3.14"
+          ]
+        },
+        {
+          "title": "Translate `c-api/contextvars.po`",
+          "url": "https://github.com/python/python-docs-es/issues/3832",
+          "repo": "python/python-docs-es",
+          "created_at": "2026-02-26T23:35:27Z",
+          "comments": 2,
+          "labels": [
+            "good first issue",
+            "3.14"
+          ]
+        },
+        {
+          "title": "Translate `c-api/stable.po`",
+          "url": "https://github.com/python/python-docs-es/issues/3829",
+          "repo": "python/python-docs-es",
+          "created_at": "2026-02-26T23:35:08Z",
+          "comments": 1,
+          "labels": [
+            "good first issue",
+            "3.14"
+          ]
+        },
+        {
+          "title": "Translate `c-api/import.po`",
+          "url": "https://github.com/python/python-docs-es/issues/3828",
+          "repo": "python/python-docs-es",
+          "created_at": "2026-02-26T23:35:01Z",
+          "comments": 1,
+          "labels": [
+            "good first issue",
+            "3.14"
+          ]
+        },
+        {
+          "title": "Translate `c-api/marshal.po`",
+          "url": "https://github.com/python/python-docs-es/issues/3825",
+          "repo": "python/python-docs-es",
+          "created_at": "2026-02-26T23:34:42Z",
+          "comments": 2,
+          "labels": [
+            "good first issue",
+            "3.14"
+          ]
+        },
+        {
+          "title": "Translate `c-api/sequence.po`",
+          "url": "https://github.com/python/python-docs-es/issues/3821",
+          "repo": "python/python-docs-es",
+          "created_at": "2026-02-26T23:34:17Z",
+          "comments": 1,
+          "labels": [
+            "good first issue",
+            "3.14"
+          ]
+        },
+        {
+          "title": "Translate `c-api/weakref.po`",
+          "url": "https://github.com/python/python-docs-es/issues/3817",
+          "repo": "python/python-docs-es",
+          "created_at": "2026-02-26T23:33:52Z",
+          "comments": 1,
+          "labels": [
+            "good first issue",
+            "3.14"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "name": "Django Software Foundation",
+    "gsoc_slug": "django-software-foundation-8o",
+    "github": "django",
+    "bucket": "python-ai",
+    "tagline": "Web framework for perfectionists with deadlines",
+    "website": "https://www.djangoproject.com",
+    "tech_tags": [
+      "django",
+      "python"
+    ],
+    "topic_tags": [
+      "python",
+      "web"
+    ],
+    "gsoc_years": [
+      2024,
+      2025,
+      2026
+    ],
+    "projects_latest_year": 2026,
+    "recent_projects": [
+      "Switch to Playwright tests for integration testing",
+      "Add generate_series() support to contrib.postgres",
+      "Implementing a Formal Experimental API Framework for Django Core",
+      "Unified Dark Mode and UI Consistency for Django\u2019s Issue Tracker"
+    ],
+    "alumni_recent": 11,
+    "github_stats": {
+      "fetched_at": "2026-12-15T07:02:05.449302+00:00",
+      "public_repos": 31,
+      "active_repos_30d": 12,
+      "active_repos_90d": 17,
+      "total_stars": 106960,
+      "open_issues": 657,
+      "languages": [
+        "Python",
+        "Dockerfile",
+        "CSS",
+        "Shell"
+      ],
+      "last_push": "2026-12-15T06:47:56+00:00",
+      "good_first_issues_open": 14,
+      "merged_prs_90d": 342,
+      "starter_issues": [
+        {
+          "title": "Improve release cycle chart: color coding, EOL labels, \"today\" line, and proper dark mode",
+          "url": "https://github.com/django/djangoproject.com/issues/2758",
+          "repo": "django/djangoproject.com",
+          "created_at": "2026-08-10T09:47:12Z",
+          "comments": 7,
+          "labels": [
+            "accessibility",
+            "docs",
+            "good first issue",
+            "enhancement"
+          ]
+        },
+        {
+          "title": "Add social media links on event pages",
+          "url": "https://github.com/django/birthday20/issues/101",
+          "repo": "django/birthday20",
+          "created_at": "2025-10-15T20:26:09Z",
+          "comments": 3,
+          "labels": [
+            "enhancement",
+            "good first issue"
+          ]
+        },
+        {
+          "title": "Vendor third-party assets (leaflet)",
+          "url": "https://github.com/django/birthday20/issues/70",
+          "repo": "django/birthday20",
+          "created_at": "2025-08-03T12:02:00Z",
+          "comments": 10,
+          "labels": [
+            "good first issue"
+          ]
+        },
+        {
+          "title": "Add link to 'Stable' doc version in the Warning Alert on top",
+          "url": "https://github.com/django/djangoproject.com/issues/2094",
+          "repo": "django/djangoproject.com",
+          "created_at": "2025-06-11T15:38:03Z",
+          "comments": 11,
+          "labels": [
+            "docs",
+            "good first issue",
+            "content"
+          ]
+        },
+        {
+          "title": "Add link to new minutes repo",
+          "url": "https://github.com/django/djangoproject.com/issues/2079",
+          "repo": "django/djangoproject.com",
+          "created_at": "2025-05-19T13:00:37Z",
+          "comments": 7,
+          "labels": [
+            "good first issue"
+          ]
+        },
+        {
+          "title": "New content: Accessibility statement",
+          "url": "https://github.com/django/djangoproject.com/issues/1430",
+          "repo": "django/djangoproject.com",
+          "created_at": "2023-11-21T10:06:53Z",
+          "comments": 13,
+          "labels": [
+            "good first issue",
+            "help needed"
+          ]
+        },
+        {
+          "title": "Make right sidebar independent from main content",
+          "url": "https://github.com/django/djangoproject.com/issues/1366",
+          "repo": "django/djangoproject.com",
+          "created_at": "2023-05-23T06:22:11Z",
+          "comments": 12,
+          "labels": [
+            "styles",
+            "accessibility",
+            "new feature",
+            "docs",
+            "good first issue"
+          ]
+        },
+        {
+          "title": "Improvements to the Corporate Sponsor Experience",
+          "url": "https://github.com/django/djangoproject.com/issues/1171",
+          "repo": "django/djangoproject.com",
+          "created_at": "2022-06-01T13:28:35Z",
+          "comments": 12,
+          "labels": [
+            "new feature",
+            "fundraising",
+            "good first issue"
+          ]
+        },
+        {
+          "title": "Improve Documentation by having list of topics fixed on the left and table of contents on the right ",
+          "url": "https://github.com/django/djangoproject.com/issues/1129",
+          "repo": "django/djangoproject.com",
+          "created_at": "2021-12-14T12:49:23Z",
+          "comments": 8,
+          "labels": [
+            "on hold",
+            "new feature",
+            "docs",
+            "good first issue"
+          ]
+        },
+        {
+          "title": "Docs for old supported versions should indicate that a newer version is available",
+          "url": "https://github.com/django/djangoproject.com/issues/1122",
+          "repo": "django/djangoproject.com",
+          "created_at": "2021-11-15T14:38:21Z",
+          "comments": 10,
+          "labels": [
+            "new feature",
+            "docs",
+            "good first issue"
+          ]
+        },
+        {
+          "title": "Support switching languages on non-docs sites",
+          "url": "https://github.com/django/djangoproject.com/issues/883",
+          "repo": "django/djangoproject.com",
+          "created_at": "2019-03-12T01:30:08Z",
+          "comments": 10,
+          "labels": [
+            "docs",
+            "i18n",
+            "good first issue"
+          ]
+        },
+        {
+          "title": "Remove non-canonical docs versions from sitemap.xml",
+          "url": "https://github.com/django/djangoproject.com/issues/878",
+          "repo": "django/djangoproject.com",
+          "created_at": "2019-03-02T13:23:22Z",
+          "comments": 10,
+          "labels": [
+            "good first issue"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "name": "SymPy",
+    "gsoc_slug": "sympy",
+    "github": "sympy",
+    "bucket": "python-ai",
+    "tagline": "SymPy is a Python library for symbolic mathematics",
+    "website": "https://www.sympy.org/",
+    "tech_tags": [
+      "jupyter",
+      "numpy",
+      "python"
+    ],
+    "topic_tags": [
+      "mathematics",
+      "physics",
+      "symbolic mathematics"
+    ],
+    "gsoc_years": [
+      2024,
+      2025,
+      2026
+    ],
+    "projects_latest_year": 2026,
+    "recent_projects": [
+      "Extending Rule-Based Symbolic Integration",
+      "Enhancement of gcd for polynomials in the sparse representation",
+      "Group Representation Theory and Character Tables",
+      "Improving Symbolic Integration in SymPy: Rationalizing Substitutions and Trigonometric Methods",
+      "Enhancing Assumptions via EUF Integration, LRA Robustness, and Property-Based Testing"
+    ],
+    "alumni_recent": 16,
+    "github_stats": {
+      "fetched_at": "2026-12-15T07:02:15.606135+00:00",
+      "public_repos": 35,
+      "active_repos_30d": 5,
+      "active_repos_90d": 6,
+      "total_stars": 16756,
+      "open_issues": 5050,
+      "languages": [
+        "Python",
+        "HTML",
+        "CSS"
+      ],
+      "last_push": "2026-12-15T03:00:44+00:00",
+      "good_first_issues_open": 2,
+      "merged_prs_90d": 457,
+      "starter_issues": [
+        {
+          "title": "misc nits",
+          "url": "https://github.com/sympy/sympy/issues/23161",
+          "repo": "sympy/sympy",
+          "created_at": "2022-02-24T14:50:49Z",
+          "comments": 1,
+          "labels": [
+            "good first issue"
+          ]
+        },
+        {
+          "title": "To see issues good to start with, click \"Easy to Fix\" \ud83e\udc6a",
+          "url": "https://github.com/sympy/sympy/issues/13520",
+          "repo": "sympy/sympy",
+          "created_at": "2017-10-23T07:07:35Z",
+          "comments": 6,
+          "labels": [
+            "Easy to Fix",
+            "good first issue"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "name": "Zulip",
+    "gsoc_slug": "zulip",
+    "github": "zulip",
+    "bucket": "python-ai",
+    "tagline": "Organized chat for distributed teams",
+    "website": "https://zulip.com/",
+    "tech_tags": [
+      "css",
+      "django",
+      "flutter",
+      "python",
+      "typescript"
+    ],
+    "topic_tags": [
+      "great developer tooling",
+      "integrations",
+      "teaching quality codebase",
+      "team chat",
+      "visual design"
+    ],
+    "gsoc_years": [
+      2024,
+      2025,
+      2026
+    ],
+    "projects_latest_year": 2026,
+    "recent_projects": [
+      "Improve the UI and visual design of the Zulip web app",
+      "Extending and improving Zulip\u2019s native integrations and incoming webhook framework.",
+      "Cluster of priority features and completing some unfinished projects",
+      "Make Zulip Integrations Accessible, Bot Permissions Management and OAuth  System",
+      "Cluster of priority features focused around message feed, editing and APIs",
+      "Zulip's REST API Documentation: Complete Endpoint Coverage and OpenAPI Spec Refactoring"
+    ],
+    "alumni_recent": 40,
+    "github_stats": {
+      "fetched_at": "2026-12-15T07:02:24.020272+00:00",
+      "public_repos": 69,
+      "active_repos_30d": 9,
+      "active_repos_90d": 9,
+      "total_stars": 31938,
+      "open_issues": 2835,
+      "languages": [
+        "Python",
+        "TypeScript",
+        "Rust",
+        "Shell",
+        "Dart"
+      ],
+      "last_push": "2026-12-15T04:32:51+00:00",
+      "good_first_issues_open": 11,
+      "merged_prs_90d": 466,
+      "starter_issues": [
+        {
+          "title": "Add a \"(you)\" indicator in direct messages list",
+          "url": "https://github.com/zulip/zulip-flutter/issues/1320",
+          "repo": "zulip/zulip-flutter",
+          "created_at": "2025-02-03T21:58:08Z",
+          "comments": 15,
+          "labels": [
+            "help wanted",
+            "good first issue",
+            "a-home"
+          ]
+        },
+        {
+          "title": "Improve how muted streams are displayed on Streams screen",
+          "url": "https://github.com/zulip/zulip-mobile/issues/5514",
+          "repo": "zulip/zulip-mobile",
+          "created_at": "2022-10-05T19:22:15Z",
+          "comments": 16,
+          "labels": [
+            "help wanted",
+            "good first issue"
+          ]
+        },
+        {
+          "title": "Use \"list\" icon for all-messages, matching web's new icon there",
+          "url": "https://github.com/zulip/zulip-mobile/issues/5303",
+          "repo": "zulip/zulip-mobile",
+          "created_at": "2022-03-17T18:43:11Z",
+          "comments": 17,
+          "labels": [
+            "help wanted",
+            "good first issue"
+          ]
+        },
+        {
+          "title": "Rename \"Night mode\" to \"Dark theme\"",
+          "url": "https://github.com/zulip/zulip-mobile/issues/5169",
+          "repo": "zulip/zulip-mobile",
+          "created_at": "2021-12-16T19:40:54Z",
+          "comments": 32,
+          "labels": [
+            "help wanted",
+            "good first issue",
+            "a-settings",
+            "webapp parity"
+          ]
+        },
+        {
+          "title": "Improve search bar UI in stream topic view",
+          "url": "https://github.com/zulip/zulip-mobile/issues/5038",
+          "repo": "zulip/zulip-mobile",
+          "created_at": "2021-10-07T18:16:05Z",
+          "comments": 15,
+          "labels": [
+            "help wanted",
+            "good first issue"
+          ]
+        },
+        {
+          "title": "api: Give quicker feedback if your credentials are wrong",
+          "url": "https://github.com/zulip/python-zulip-api/issues/533",
+          "repo": "zulip/python-zulip-api",
+          "created_at": "2020-01-29T01:31:31Z",
+          "comments": 42,
+          "labels": [
+            "good first issue"
+          ]
+        },
+        {
+          "title": "Zulip client should detect the presence of a zuliprc in $PWD.",
+          "url": "https://github.com/zulip/python-zulip-api/issues/497",
+          "repo": "zulip/python-zulip-api",
+          "created_at": "2019-01-21T16:11:22Z",
+          "comments": 11,
+          "labels": [
+            "good first issue"
+          ]
+        },
+        {
+          "title": "bots: Fix error handling for bot not found.",
+          "url": "https://github.com/zulip/python-zulip-api/issues/489",
+          "repo": "zulip/python-zulip-api",
+          "created_at": "2018-11-30T18:01:52Z",
+          "comments": 16,
+          "labels": [
+            "good first issue"
+          ]
+        },
+        {
+          "title": "Test out onboarding flows and identify issues",
+          "url": "https://github.com/zulip/zulip-mobile/issues/3132",
+          "repo": "zulip/zulip-mobile",
+          "created_at": "2018-11-10T01:15:58Z",
+          "comments": 4,
+          "labels": [
+            "help wanted",
+            "good first issue",
+            "a-onboarding"
+          ]
+        },
+        {
+          "title": "Authentication with zuliprc file",
+          "url": "https://github.com/zulip/zulip-csharp/issues/12",
+          "repo": "zulip/zulip-csharp",
+          "created_at": "2017-12-18T21:42:37Z",
+          "comments": 1,
+          "labels": [
+            "enhancement",
+            "good first issue"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "name": "OWASP Foundation",
+    "gsoc_slug": "owasp-foundation",
+    "github": "OWASP",
+    "bucket": "python-ai",
+    "tagline": "No more insecure software.",
+    "website": "https://owasp.org",
+    "tech_tags": [
+      "Juice Shop",
+      "ZAP",
+      "java",
+      "javascript",
+      "python"
+    ],
+    "topic_tags": [
+      "DevSecOps",
+      "application security",
+      "cloud",
+      "cybersecurity",
+      "web"
+    ],
+    "gsoc_years": [
+      2024,
+      2025,
+      2026
+    ],
+    "projects_latest_year": 2026,
+    "recent_projects": [
+      "PyGoat v3 \u2013 Microservices, Labs, and Learning Paths",
+      "OWASP GenAI Security Project : FinBot CTF (Agentic AI Security \u201cJuice Shop\u201d)",
+      "BLT Vanish: A Cybersecurity Guardian that protects a Person\u2019s Digital Life in Real-time",
+      "BLT: NetGuardian \u2014 Zero-trust finding ingestion, CVE-aware triage, and verified events",
+      "Community Driven Plugin Ecosystem for OWTF",
+      "OWASP FinBot:Guardrail & Detection Framework with Realistic Agentic Security Scenarios (MCP-Ready)"
+    ],
+    "alumni_recent": 48,
+    "github_stats": {
+      "fetched_at": "2026-12-15T07:02:33.355599+00:00",
+      "public_repos": 1450,
+      "active_repos_30d": 100,
+      "active_repos_90d": 100,
+      "total_stars": 93036,
+      "open_issues": 2506,
+      "languages": [
+        "Python",
+        "HTML",
+        "JavaScript",
+        "TypeScript",
+        "Java",
+        "CSS"
+      ],
+      "last_push": "2026-12-15T07:02:29+00:00",
+      "good_first_issues_open": 53,
+      "merged_prs_90d": 4055,
+      "starter_issues": [
+        {
+          "title": "--check-maintenance looks up npm aliases under the alias name instead of the registry package",
+          "url": "https://github.com/OWASP/cve-lite-cli/issues/1993",
+          "repo": "OWASP/cve-lite-cli",
+          "created_at": "2026-12-05T23:05:44Z",
+          "comments": 6,
+          "labels": [
+            "bug",
+            "help wanted",
+            "good first issue"
+          ]
+        },
+        {
+          "title": "[Bug] Yarn Berry counts a fix blocked by a root resolutions pin",
+          "url": "https://github.com/OWASP/cve-lite-cli/issues/1963",
+          "repo": "OWASP/cve-lite-cli",
+          "created_at": "2026-12-03T19:11:07Z",
+          "comments": 4,
+          "labels": [
+            "bug",
+            "help wanted",
+            "good first issue",
+            "parser"
+          ]
+        },
+        {
+          "title": "[Bug] SPDX flattens nested dependencies in an npm v1 lockfile",
+          "url": "https://github.com/OWASP/cve-lite-cli/issues/1856",
+          "repo": "OWASP/cve-lite-cli",
+          "created_at": "2026-11-27T17:29:11Z",
+          "comments": 5,
+          "labels": [
+            "bug",
+            "good first issue",
+            "parser"
+          ]
+        },
+        {
+          "title": "--osv-url prints a password in the URL in plain text",
+          "url": "https://github.com/OWASP/cve-lite-cli/issues/1642",
+          "repo": "OWASP/cve-lite-cli",
+          "created_at": "2026-11-13T15:32:52Z",
+          "comments": 15,
+          "labels": [
+            "bug",
+            "good first issue"
+          ]
+        },
+        {
+          "title": "docs/aws.md: add sizing guidance from the first real event",
+          "url": "https://github.com/OWASP/owasp-ctf-in-a-box/issues/751",
+          "repo": "OWASP/owasp-ctf-in-a-box",
+          "created_at": "2026-11-10T13:04:52Z",
+          "comments": 5,
+          "labels": [
+            "documentation",
+            "good first issue",
+            "size:S",
+            "area:docs",
+            "terraform"
+          ]
+        },
+        {
+          "title": "Add a glossary of framework terms",
+          "url": "https://github.com/OWASP/OWASP-Top-10-Neocloud-and-AI-Data-Center-Security-Risks/issues/4",
+          "repo": "OWASP/OWASP-Top-10-Neocloud-and-AI-Data-Center-Security-Risks",
+          "created_at": "2026-10-05T15:03:08Z",
+          "comments": 5,
+          "labels": [
+            "documentation",
+            "good first issue"
+          ]
+        },
+        {
+          "title": "feat(scanner): migrate Function App, Backup and Private Endpoint rules to the evaluate() contract",
+          "url": "https://github.com/OWASP/openshield/issues/379",
+          "repo": "OWASP/openshield",
+          "created_at": "2026-10-04T01:08:35Z",
+          "comments": 4,
+          "labels": [
+            "enhancement",
+            "good first issue",
+            "help wanted",
+            "blocked",
+            "priority: medium",
+            "python"
+          ]
+        },
+        {
+          "title": "feat(scanner): migrate Cosmos DB, Redis Cache and data link rules to the evaluate() contract",
+          "url": "https://github.com/OWASP/openshield/issues/378",
+          "repo": "OWASP/openshield",
+          "created_at": "2026-10-04T01:08:34Z",
+          "comments": 5,
+          "labels": [
+            "enhancement",
+            "good first issue",
+            "help wanted",
+            "blocked",
+            "priority: medium",
+            "python"
+          ]
+        },
+        {
+          "title": "Translate new GUID/authorization note to Persian (Farsi) (API1:2023)",
+          "url": "https://github.com/OWASP/API-Security/issues/157",
+          "repo": "OWASP/API-Security",
+          "created_at": "2026-08-25T07:36:10Z",
+          "comments": 3,
+          "labels": [
+            "help wanted",
+            "good first issue",
+            "translation"
+          ]
+        },
+        {
+          "title": "Fix inconsistent table markup and heading spacing in five component files",
+          "url": "https://github.com/OWASP/owasp-istg/issues/39",
+          "repo": "OWASP/owasp-istg",
+          "created_at": "2026-07-30T15:06:56Z",
+          "comments": 3,
+          "labels": [
+            "documentation",
+            "good first issue"
+          ]
+        },
+        {
+          "title": "Repositories static sitemap lastmod always uses current time instead of latest repository update",
+          "url": "https://github.com/OWASP/Nest/issues/5259",
+          "repo": "OWASP/Nest",
+          "created_at": "2026-07-20T17:30:00Z",
+          "comments": 17,
+          "labels": [
+            "good first issue"
+          ]
+        },
+        {
+          "title": "Make Navbar responsive",
+          "url": "https://github.com/OWASP/Nest/issues/5184",
+          "repo": "OWASP/Nest",
+          "created_at": "2026-07-11T04:49:26Z",
+          "comments": 10,
+          "labels": [
+            "bug",
+            "good first issue",
+            "frontend",
+            "cat-reloaded-2026"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "name": "NumFOCUS",
+    "gsoc_slug": "numfocus",
+    "github": "numfocus",
+    "bucket": "python-ai",
+    "tagline": "NumFOCUS promotes open source scientific software.",
+    "website": "https://numfocus.org",
+    "tech_tags": [
+      "c++",
+      "julia",
+      "python",
+      "r"
+    ],
+    "topic_tags": [
+      "ai",
+      "data science",
+      "graphics",
+      "numerical computation",
+      "scientific computing"
+    ],
+    "gsoc_years": [
+      2024,
+      2025,
+      2026
+    ],
+    "projects_latest_year": 2026,
+    "recent_projects": [
+      "DeepForest: Recovering computer vision annotations from historical airborne imagery monitoring",
+      "pvlib: Standardizing Diffuse Irradiance Components and Extending ModelChain's Optical Loss Modeling",
+      "Conversational Data Visualization: A Live, Interactive Data-Viz Rendering System for LLMs over MCP",
+      "Add Spatio-Temporal Datasets Support to GRASS Data Catalog GUI",
+      "Serialization Of Map and Model Classes into ASDF format",
+      "Trainite: A Toolbox for Machine Learning Experimentation"
+    ],
+    "alumni_recent": 92,
+    "github_stats": {
+      "fetched_at": "2026-12-15T07:02:43.495977+00:00",
+      "public_repos": 65,
+      "active_repos_30d": 2,
+      "active_repos_90d": 2,
+      "total_stars": 1588,
+      "open_issues": 589,
+      "languages": [
+        "JavaScript"
+      ],
+      "last_push": "2026-12-03T21:51:57+00:00",
+      "good_first_issues_open": 0,
+      "merged_prs_90d": 18,
+      "starter_issues": []
+    }
+  },
+  {
+    "name": "Kubeflow",
+    "gsoc_slug": "kubeflow",
+    "github": "kubeflow",
+    "bucket": "python-ai",
+    "tagline": "The Machine Learning Toolkit for Kubernetes (AI)",
+    "website": "https://kubeflow.org",
+    "tech_tags": [
+      "YAML",
+      "go",
+      "kubernetes",
+      "python",
+      "typescript"
+    ],
+    "topic_tags": [
+      "AI/ML",
+      "generative AI",
+      "kubernetes",
+      "machine learning"
+    ],
+    "gsoc_years": [
+      2024,
+      2025,
+      2026
+    ],
+    "projects_latest_year": 2026,
+    "recent_projects": [
+      "Kubeflow SDK/SparkClient - Batch Jobs, Observability & Production Readiness",
+      "Project 5: Helm Charts for Kubeflow Pipelines and Katib \u2014 Danish Siddiqui",
+      "Platform Scalability and Security",
+      "Project 11 - Composable Kale Notebooks with Visual Pipeline Editor",
+      "Project 6: MCP Server for Kubeflow SDK",
+      "Dynamic LLM Trainer Framework for Kubeflow \u2014 TRL Backend with Pluggable Multi-Framework Support"
+    ],
+    "alumni_recent": 27,
+    "github_stats": {
+      "fetched_at": "2026-12-15T07:02:52.277232+00:00",
+      "public_repos": 50,
+      "active_repos_30d": 23,
+      "active_repos_90d": 25,
+      "total_stars": 33400,
+      "open_issues": 1310,
+      "languages": [
+        "Python",
+        "Go",
+        "TypeScript",
+        "Jupyter Notebook",
+        "YAML",
+        "HTML"
+      ],
+      "last_push": "2026-12-15T05:08:15+00:00",
+      "good_first_issues_open": 34,
+      "merged_prs_90d": 2715,
+      "starter_issues": [
+        {
+          "title": "Remove configurable controller health probe endpoint names",
+          "url": "https://github.com/kubeflow/trainer/issues/4579",
+          "repo": "kubeflow/trainer",
+          "created_at": "2026-12-03T20:09:27Z",
+          "comments": 7,
+          "labels": [
+            "good first issue",
+            "kind/cleanup",
+            "area/controller",
+            "area/deployment",
+            "priority/backlog"
+          ]
+        },
+        {
+          "title": "Build arm64 images on native GitHub arm64 runners instead of QEMU",
+          "url": "https://github.com/kubeflow/spark-operator/issues/3344",
+          "repo": "kubeflow/spark-operator",
+          "created_at": "2026-11-28T23:45:56Z",
+          "comments": 2,
+          "labels": [
+            "help wanted",
+            "good first issue",
+            "kind/feature"
+          ]
+        },
+        {
+          "title": "Auto-merge Dependabot PRs when CI passes",
+          "url": "https://github.com/kubeflow/trainer/issues/4347",
+          "repo": "kubeflow/trainer",
+          "created_at": "2026-10-28T20:44:21Z",
+          "comments": 12,
+          "labels": [
+            "help wanted",
+            "good first issue",
+            "kind/feature",
+            "area/ci"
+          ]
+        },
+        {
+          "title": "Add reusable PR admission gate workflow for external contributors",
+          "url": "https://github.com/kubeflow/testing/issues/1097",
+          "repo": "kubeflow/testing",
+          "created_at": "2026-10-23T19:15:52Z",
+          "comments": 2,
+          "labels": [
+            "help wanted",
+            "good first issue"
+          ]
+        },
+        {
+          "title": "fix(trainer): fall back for last_seen in inspect_controller events",
+          "url": "https://github.com/kubeflow/mcp-server/issues/449",
+          "repo": "kubeflow/mcp-server",
+          "created_at": "2026-10-21T05:56:19Z",
+          "comments": 6,
+          "labels": [
+            "good first issue",
+            "help wanted",
+            "area/trainer",
+            "kind/bug"
+          ]
+        },
+        {
+          "title": "test(e2e): verify HTTP auth and persona enforcement",
+          "url": "https://github.com/kubeflow/mcp-server/issues/437",
+          "repo": "kubeflow/mcp-server",
+          "created_at": "2026-10-20T19:53:19Z",
+          "comments": 6,
+          "labels": [
+            "good first issue",
+            "help wanted",
+            "area/core"
+          ]
+        },
+        {
+          "title": "test(e2e): verify CPU TrainJob reaches completion",
+          "url": "https://github.com/kubeflow/mcp-server/issues/436",
+          "repo": "kubeflow/mcp-server",
+          "created_at": "2026-10-20T19:52:59Z",
+          "comments": 4,
+          "labels": [
+            "good first issue",
+            "help wanted",
+            "area/trainer"
+          ]
+        },
+        {
+          "title": "Add a make verify-release target for published release artifacts",
+          "url": "https://github.com/kubeflow/spark-operator/issues/3235",
+          "repo": "kubeflow/spark-operator",
+          "created_at": "2026-10-13T11:53:35Z",
+          "comments": 5,
+          "labels": [
+            "help wanted",
+            "good first issue",
+            "kind/feature"
+          ]
+        },
+        {
+          "title": "Upgrade the bundled kubectl and automate updates",
+          "url": "https://github.com/kubeflow/spark-operator/issues/3234",
+          "repo": "kubeflow/spark-operator",
+          "created_at": "2026-10-13T11:26:54Z",
+          "comments": 4,
+          "labels": [
+            "help wanted",
+            "good first issue",
+            "kind/feature"
+          ]
+        },
+        {
+          "title": "Validate SparkConnect spec.deps in the admission webhook",
+          "url": "https://github.com/kubeflow/spark-operator/issues/3233",
+          "repo": "kubeflow/spark-operator",
+          "created_at": "2026-10-13T08:58:14Z",
+          "comments": 4,
+          "labels": [
+            "help wanted",
+            "good first issue"
+          ]
+        },
+        {
+          "title": "feat(core): expose Prometheus metrics at the HTTP edge",
+          "url": "https://github.com/kubeflow/mcp-server/issues/303",
+          "repo": "kubeflow/mcp-server",
+          "created_at": "2026-10-02T19:46:07Z",
+          "comments": 8,
+          "labels": [
+            "good first issue",
+            "help wanted",
+            "kind/feature",
+            "needs-triage",
+            "area/core"
+          ]
+        },
+        {
+          "title": "Webhook Validation for SparkApplication dynamic allocation",
+          "url": "https://github.com/kubeflow/spark-operator/issues/3127",
+          "repo": "kubeflow/spark-operator",
+          "created_at": "2026-08-30T01:00:38Z",
+          "comments": 5,
+          "labels": [
+            "help wanted",
+            "good first issue"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "name": "DeepChem",
+    "gsoc_slug": "deepchem",
+    "github": "deepchem",
+    "bucket": "python-ai",
+    "tagline": "Democratize AI for drug discovery.",
+    "website": "https://www.deepchem.io",
+    "tech_tags": [
+      "HuggingFace",
+      "numpy",
+      "python",
+      "pytorch"
+    ],
+    "topic_tags": [
+      "Drug Discovery",
+      "artificial intelligence",
+      "biology",
+      "chemistry",
+      "materials science"
+    ],
+    "gsoc_years": [
+      2024,
+      2025,
+      2026
+    ],
+    "projects_latest_year": 2026,
+    "recent_projects": [
+      "DeepChem-Compatible RFDiffusion Implementation",
+      "Implement RFDiffusion and RFDiffusion All-Atom in DeepChem",
+      "Machine Learning Interatomic Potentials (MLIP) in DeepChem using E(3)-Equivariant Neural Networks",
+      "OLMo Support For 7B models In DeepChem",
+      "Single Cell and DNA Foundation Models"
+    ],
+    "alumni_recent": 19,
+    "github_stats": {
+      "fetched_at": "2026-12-15T07:03:01.323819+00:00",
+      "public_repos": 19,
+      "active_repos_30d": 0,
+      "active_repos_90d": 0,
+      "total_stars": 8005,
+      "open_issues": 655,
+      "languages": [],
+      "last_push": "2026-08-20T19:01:34+00:00",
+      "good_first_issues_open": 2,
+      "merged_prs_90d": 0,
+      "starter_issues": [
+        {
+          "title": "Add Thorough Documentation on How to Contribute a Dataset to MoleculeNet",
+          "url": "https://github.com/deepchem/moleculenet/issues/11",
+          "repo": "deepchem/moleculenet",
+          "created_at": "2020-06-19T23:48:05Z",
+          "comments": 2,
+          "labels": [
+            "documentation",
+            "good first issue",
+            "help wanted"
+          ]
+        },
+        {
+          "title": "Creating Scripts to Run MoleculeNet Suite Automatically",
+          "url": "https://github.com/deepchem/moleculenet/issues/9",
+          "repo": "deepchem/moleculenet",
+          "created_at": "2020-06-17T19:27:57Z",
+          "comments": 3,
+          "labels": [
+            "good first issue",
+            "help wanted"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "name": "rocket.chat",
+    "gsoc_slug": "rocketchat",
+    "github": "RocketChat",
+    "bucket": "web-ts",
+    "tagline": "Open source communications platform for the AI age",
+    "website": "https://github.com/RocketChat",
+    "tech_tags": [
+      "LLM",
+      "generative ai",
+      "javascript",
+      "node",
+      "typescript"
+    ],
+    "topic_tags": [
+      "Chat platform",
+      "Team Collaboration",
+      "communications",
+      "group chat",
+      "messaging"
+    ],
+    "gsoc_years": [
+      2024,
+      2025,
+      2026
+    ],
+    "projects_latest_year": 2026,
+    "recent_projects": [
+      "High-Performance Message Parser Rewrite",
+      "Rocket.Chat: Code Analyzer Agentic Inference Context Reduction Mechanics",
+      "New Users Anti Spammer System",
+      "EmbeddedChat 2026: Modernize APIs, Enable Matrix Federation, Add Pluggable AI, and Improve Mobile UX",
+      "Agenda Jobs Admin Page",
+      "OpenClaw Integration for Rocket.Chat"
+    ],
+    "alumni_recent": 46,
+    "github_stats": {
+      "fetched_at": "2026-12-15T07:03:10.587132+00:00",
+      "public_repos": 336,
+      "active_repos_30d": 18,
+      "active_repos_90d": 32,
+      "total_stars": 52076,
+      "open_issues": 3377,
+      "languages": [
+        "TypeScript",
+        "Go",
+        "Shell",
+        "Objective-C",
+        "JavaScript",
+        "Dockerfile"
+      ],
+      "last_push": "2026-12-15T07:02:25+00:00",
+      "good_first_issues_open": 30,
+      "merged_prs_90d": 1564,
+      "starter_issues": [
+        {
+          "title": "Update Strapi to Latest version",
+          "url": "https://github.com/RocketChat/RC4Conferences/issues/133",
+          "repo": "RocketChat/RC4Conferences",
+          "created_at": "2023-04-11T06:29:32Z",
+          "comments": 3,
+          "labels": [
+            "good first issue",
+            "help wanted",
+            "milestone-0"
+          ]
+        },
+        {
+          "title": "[TODO] Create a Event User Registration Component",
+          "url": "https://github.com/RocketChat/RC4Conferences/issues/106",
+          "repo": "RocketChat/RC4Conferences",
+          "created_at": "2023-01-28T18:19:22Z",
+          "comments": 6,
+          "labels": [
+            "good first issue",
+            "wontfix",
+            "reactjs/nextjs",
+            "milestone-1"
+          ]
+        },
+        {
+          "title": "[TODO] Create a new Event Location Component",
+          "url": "https://github.com/RocketChat/RC4Conferences/issues/104",
+          "repo": "RocketChat/RC4Conferences",
+          "created_at": "2023-01-28T18:05:52Z",
+          "comments": 4,
+          "labels": [
+            "good first issue",
+            "reactjs/nextjs",
+            "milestone-3"
+          ]
+        },
+        {
+          "title": "[TODO] Create a new form component to fill in the Sponsor Details",
+          "url": "https://github.com/RocketChat/RC4Conferences/issues/102",
+          "repo": "RocketChat/RC4Conferences",
+          "created_at": "2023-01-28T17:48:50Z",
+          "comments": 4,
+          "labels": [
+            "good first issue",
+            "reactjs/nextjs",
+            "milestone-2"
+          ]
+        },
+        {
+          "title": "[TODO] Create a Component for customizing the User Registration for an Event",
+          "url": "https://github.com/RocketChat/RC4Conferences/issues/101",
+          "repo": "RocketChat/RC4Conferences",
+          "created_at": "2023-01-28T17:45:42Z",
+          "comments": 12,
+          "labels": [
+            "good first issue",
+            "reactjs/nextjs",
+            "milestone-1"
+          ]
+        },
+        {
+          "title": "[TODO] Create a new component to mark the event on their Calendar",
+          "url": "https://github.com/RocketChat/RC4Conferences/issues/100",
+          "repo": "RocketChat/RC4Conferences",
+          "created_at": "2023-01-28T17:36:07Z",
+          "comments": 5,
+          "labels": [
+            "good first issue",
+            "reactjs/nextjs",
+            "milestone-1"
+          ]
+        },
+        {
+          "title": "[TODO] Create a Form Component to get event organizer social links & Links Display Component",
+          "url": "https://github.com/RocketChat/RC4Conferences/issues/99",
+          "repo": "RocketChat/RC4Conferences",
+          "created_at": "2023-01-28T17:30:44Z",
+          "comments": 11,
+          "labels": [
+            "good first issue",
+            "reactjs/nextjs"
+          ]
+        },
+        {
+          "title": "[TODO] Create a Ticket & Registration Form Component",
+          "url": "https://github.com/RocketChat/RC4Conferences/issues/97",
+          "repo": "RocketChat/RC4Conferences",
+          "created_at": "2023-01-28T15:19:20Z",
+          "comments": 9,
+          "labels": [
+            "good first issue",
+            "reactjs/nextjs",
+            "milestone-1"
+          ]
+        },
+        {
+          "title": "Chore: Redundant data in .env file",
+          "url": "https://github.com/RocketChat/RC4Conferences/issues/66",
+          "repo": "RocketChat/RC4Conferences",
+          "created_at": "2022-12-19T06:11:54Z",
+          "comments": 20,
+          "labels": [
+            "good first issue"
+          ]
+        },
+        {
+          "title": "Omnichannel transfer comment is not wrapped to multiple lines",
+          "url": "https://github.com/RocketChat/Rocket.Chat/issues/26723",
+          "repo": "RocketChat/Rocket.Chat",
+          "created_at": "2022-08-29T10:24:21Z",
+          "comments": 79,
+          "labels": [
+            "area: ui/ux",
+            "hacktoberfest",
+            "good first issue"
+          ]
+        },
+        {
+          "title": "[TODO] Add a Map Component",
+          "url": "https://github.com/RocketChat/RC4Community/issues/152",
+          "repo": "RocketChat/RC4Community",
+          "created_at": "2022-05-05T14:06:54Z",
+          "comments": 10,
+          "labels": [
+            "good first issue"
+          ]
+        },
+        {
+          "title": "[TODO]  Add camera shot picture immediately -- IPFS component - for Person to Person Commerce",
+          "url": "https://github.com/RocketChat/RC4Community/issues/144",
+          "repo": "RocketChat/RC4Community",
+          "created_at": "2022-04-08T19:13:14Z",
+          "comments": 2,
+          "labels": [
+            "good first issue"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "name": "CircuitVerse.org",
+    "gsoc_slug": "circuitverseorg",
+    "github": "CircuitVerse",
+    "bucket": "web-ts",
+    "tagline": "Build and learn logic circuits in the cloud!",
+    "website": "http://circuitverse.org/",
+    "tech_tags": [
+      "canvas",
+      "javascript",
+      "rails",
+      "ruby",
+      "vue"
+    ],
+    "topic_tags": [
+      "digital logic design",
+      "education",
+      "pedagogy",
+      "simulation",
+      "web"
+    ],
+    "gsoc_years": [
+      2024,
+      2025,
+      2026
+    ],
+    "projects_latest_year": 2026,
+    "recent_projects": [
+      "CircuitVerse Mobile App Enhancement",
+      "Structured Format for Saved Circuit Data",
+      "CircuitVerse Simulator Integration",
+      "Enterprise & Institutional Organization Features \u2014 CircuitVerse",
+      "Client Side Verilog Synthesis",
+      "Assignment Suite & Classroom Workflow Enhancement"
+    ],
+    "alumni_recent": 17,
+    "github_stats": {
+      "fetched_at": "2026-12-15T07:03:20.385051+00:00",
+      "public_repos": 20,
+      "active_repos_30d": 4,
+      "active_repos_90d": 6,
+      "total_stars": 1781,
+      "open_issues": 1136,
+      "languages": [
+        "JavaScript",
+        "Markdown",
+        "Dart",
+        "SCSS",
+        "TypeScript"
+      ],
+      "last_push": "2026-12-14T22:29:14+00:00",
+      "good_first_issues_open": 59,
+      "merged_prs_90d": 86,
+      "starter_issues": [
+        {
+          "title": "typecheck(v1): merge duplicate useState script blocks in Export and Import dialogs (4 errors)",
+          "url": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1423",
+          "repo": "CircuitVerse/cv-frontend-vue",
+          "created_at": "2026-10-13T14:08:36Z",
+          "comments": 2,
+          "labels": [
+            "good first issue"
+          ]
+        },
+        {
+          "title": "typecheck(v1): fix engine simulation-queue types \u2014 contentionPending, resolve, message data (8 errors)",
+          "url": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1421",
+          "repo": "CircuitVerse/cv-frontend-vue",
+          "created_at": "2026-10-13T14:08:35Z",
+          "comments": 2,
+          "labels": [
+            "good first issue",
+            "JS to TS migration"
+          ]
+        },
+        {
+          "title": "typecheck(v1): make SimulationArea interface match runtime use \u2014 bounds, canvas, objectList (9 errors)",
+          "url": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1418",
+          "repo": "CircuitVerse/cv-frontend-vue",
+          "created_at": "2026-10-13T14:08:33Z",
+          "comments": 1,
+          "labels": [
+            "good first issue",
+            "JS to TS migration"
+          ]
+        },
+        {
+          "title": "typecheck(v1): fix Node JavaScript-inference shape \u2014 queueProperties, verilogLabel, bitWidth (13 errors)",
+          "url": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1419",
+          "repo": "CircuitVerse/cv-frontend-vue",
+          "created_at": "2026-10-13T14:08:33Z",
+          "comments": 1,
+          "labels": [
+            "good first issue",
+            "JS to TS migration"
+          ]
+        },
+        {
+          "title": "typecheck(v1): type DOM and ref access in CustomShortcut dialog (2 errors)",
+          "url": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1417",
+          "repo": "CircuitVerse/cv-frontend-vue",
+          "created_at": "2026-10-13T14:08:33Z",
+          "comments": 0,
+          "labels": [
+            "good first issue"
+          ]
+        },
+        {
+          "title": "typecheck(v1): fix DeleteCircuit store cast and unreachable nullish coalescing (3 errors)",
+          "url": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1415",
+          "repo": "CircuitVerse/cv-frontend-vue",
+          "created_at": "2026-10-13T14:08:30Z",
+          "comments": 1,
+          "labels": [
+            "good first issue"
+          ]
+        },
+        {
+          "title": "typecheck(v1): pin CircuitElement propagationDelay type via JSDoc (9 errors)",
+          "url": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1416",
+          "repo": "CircuitVerse/cv-frontend-vue",
+          "created_at": "2026-10-13T14:08:30Z",
+          "comments": 1,
+          "labels": [
+            "good first issue",
+            "JS to TS migration"
+          ]
+        },
+        {
+          "title": "typecheck(v1): widen Circuit and switchCircuit id types in events.ts (4 errors)",
+          "url": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1414",
+          "repo": "CircuitVerse/cv-frontend-vue",
+          "created_at": "2026-10-13T14:08:30Z",
+          "comments": 1,
+          "labels": [
+            "good first issue",
+            "JS to TS migration"
+          ]
+        },
+        {
+          "title": "refactor(v1): add lang=ts + script setup to Logo and TextEditor Vue Single-File Components",
+          "url": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1410",
+          "repo": "CircuitVerse/cv-frontend-vue",
+          "created_at": "2026-10-13T13:34:17Z",
+          "comments": 1,
+          "labels": [
+            "good first issue"
+          ]
+        },
+        {
+          "title": "refactor(v1): migrate restrictedElementDiv.js to RestrictedElementNotice.vue reactive component",
+          "url": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1411",
+          "repo": "CircuitVerse/cv-frontend-vue",
+          "created_at": "2026-10-13T13:34:17Z",
+          "comments": 4,
+          "labels": [
+            "good first issue"
+          ]
+        },
+        {
+          "title": "refactor(v1): remove jQuery from ApplyThemes and CombinationalAnalysis Vue dialogs",
+          "url": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1412",
+          "repo": "CircuitVerse/cv-frontend-vue",
+          "created_at": "2026-10-13T13:34:17Z",
+          "comments": 4,
+          "labels": [
+            "good first issue"
+          ]
+        },
+        {
+          "title": "refactor(v1): convert LSB + MSB splitter helpers to TypeScript",
+          "url": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1409",
+          "repo": "CircuitVerse/cv-frontend-vue",
+          "created_at": "2026-10-13T13:34:11Z",
+          "comments": 5,
+          "labels": [
+            "good first issue",
+            "JS to TS migration"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "name": "Wagtail",
+    "gsoc_slug": "wagtail",
+    "github": "wagtail",
+    "bucket": "web-ts",
+    "tagline": "The powerful Python CMS for modern websites",
+    "website": "https://wagtail.org/",
+    "tech_tags": [
+      "django",
+      "javascript",
+      "python"
+    ],
+    "topic_tags": [
+      "accessibility",
+      "cms",
+      "web"
+    ],
+    "gsoc_years": [
+      2024,
+      2025,
+      2026
+    ],
+    "projects_latest_year": 2026,
+    "recent_projects": [
+      "Guide website revamp",
+      "Wagtail Bakerydemo Incremental Redesign",
+      "Scaling translation operations in wagtail-localize",
+      "Wagtail Starter Kit Upgrade Stabilization Modernization Developer Experience"
+    ],
+    "alumni_recent": 10,
+    "github_stats": {
+      "fetched_at": "2026-12-15T07:03:28.478214+00:00",
+      "public_repos": 72,
+      "active_repos_30d": 22,
+      "active_repos_90d": 32,
+      "total_stars": 28155,
+      "open_issues": 1655,
+      "languages": [
+        "Python",
+        "JavaScript",
+        "TypeScript",
+        "HTML",
+        "Just",
+        "SCSS"
+      ],
+      "last_push": "2026-12-14T23:44:11+00:00",
+      "good_first_issues_open": 10,
+      "merged_prs_90d": 286,
+      "starter_issues": [
+        {
+          "title": "Replace usage of deprecated `user_can_edit_snippet_type` for Wagtail 8.0+",
+          "url": "https://github.com/wagtail/wagtail-localize/issues/967",
+          "repo": "wagtail/wagtail-localize",
+          "created_at": "2026-10-08T08:51:50Z",
+          "comments": 4,
+          "labels": [
+            "help wanted",
+            "good first issue",
+            "type:maintenance"
+          ]
+        },
+        {
+          "title": "No GSoC on Wagtail core in 2027",
+          "url": "https://github.com/wagtail/wagtail/issues/14705",
+          "repo": "wagtail/wagtail",
+          "created_at": "2026-10-07T16:25:51Z",
+          "comments": 0,
+          "labels": [
+            "good first issue",
+            "GSOC"
+          ]
+        },
+        {
+          "title": "Missing imports for exceptions in `NewsListingPage.paginate_queryset`",
+          "url": "https://github.com/wagtail/news-template/issues/65",
+          "repo": "wagtail/news-template",
+          "created_at": "2026-02-22T15:54:13Z",
+          "comments": 3,
+          "labels": [
+            "bug",
+            "good first issue",
+            "component:Page"
+          ]
+        },
+        {
+          "title": "On large screens full width is not used, but page TOC need horizontal scrolling",
+          "url": "https://github.com/wagtail/sphinx-wagtail-theme/issues/223",
+          "repo": "wagtail/sphinx-wagtail-theme",
+          "created_at": "2022-10-14T22:30:29Z",
+          "comments": 5,
+          "labels": [
+            "good first issue"
+          ]
+        },
+        {
+          "title": "Add lazy loading and async decoding to images",
+          "url": "https://github.com/wagtail/sphinx-wagtail-theme/issues/177",
+          "repo": "wagtail/sphinx-wagtail-theme",
+          "created_at": "2022-05-26T22:08:02Z",
+          "comments": 5,
+          "labels": [
+            "good first issue"
+          ]
+        },
+        {
+          "title": "publish give loop when foget to save",
+          "url": "https://github.com/wagtail/wagtail-localize/issues/508",
+          "repo": "wagtail/wagtail-localize",
+          "created_at": "2022-01-19T14:36:42Z",
+          "comments": 4,
+          "labels": [
+            "good first issue",
+            "javascript"
+          ]
+        },
+        {
+          "title": "Plugin handlePastedText doesn't get called when setting stripPastedStyles=false",
+          "url": "https://github.com/wagtail/draftail/issues/435",
+          "repo": "wagtail/draftail",
+          "created_at": "2021-01-18T14:46:04Z",
+          "comments": 1,
+          "labels": [
+            "bug",
+            "help wanted",
+            "good first issue"
+          ]
+        },
+        {
+          "title": "System checks",
+          "url": "https://github.com/wagtail/wagtail-localize/issues/16",
+          "repo": "wagtail/wagtail-localize",
+          "created_at": "2019-10-04T16:03:18Z",
+          "comments": 2,
+          "labels": [
+            "help wanted",
+            "good first issue"
+          ]
+        },
+        {
+          "title": "Add character replacements for typing convenience & typographic correctness",
+          "url": "https://github.com/wagtail/draftail/issues/113",
+          "repo": "wagtail/draftail",
+          "created_at": "2017-11-24T18:34:44Z",
+          "comments": 2,
+          "labels": [
+            "enhancement",
+            "help wanted",
+            "question",
+            "good first issue"
+          ]
+        },
+        {
+          "title": "Add example of a shortcut button for indentation / unindentation",
+          "url": "https://github.com/wagtail/draftail/issues/111",
+          "repo": "wagtail/draftail",
+          "created_at": "2017-11-16T16:44:13Z",
+          "comments": 3,
+          "labels": [
+            "enhancement",
+            "help wanted",
+            "good first issue"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "name": "Open Food Facts",
+    "gsoc_slug": "open-food-facts",
+    "github": "openfoodfacts",
+    "bucket": "web-ts",
+    "tagline": "Better food choices for your health & the planet",
+    "website": "https://world.openfoodfacts.org/discover",
+    "tech_tags": [
+      "flutter",
+      "javascript",
+      "machine learning",
+      "perl",
+      "python"
+    ],
+    "topic_tags": [
+      "environment",
+      "food",
+      "health",
+      "mobile",
+      "open data"
+    ],
+    "gsoc_years": [
+      2025,
+      2026
+    ],
+    "projects_latest_year": 2026,
+    "recent_projects": [
+      "Canadian OLAP Integrated Database",
+      "Reference Database: A Ground-Truth Food Data Platform for Canada",
+      "Open Food Facts Explorer - a new generation Frontend"
+    ],
+    "alumni_recent": 7,
+    "github_stats": {
+      "fetched_at": "2026-12-15T07:03:37.805613+00:00",
+      "public_repos": 127,
+      "active_repos_30d": 71,
+      "active_repos_90d": 74,
+      "total_stars": 6383,
+      "open_issues": 4608,
+      "languages": [
+        "Python",
+        "JavaScript",
+        "HTML",
+        "TypeScript",
+        "Ruby",
+        "Java"
+      ],
+      "last_push": "2026-12-15T07:02:14+00:00",
+      "good_first_issues_open": 132,
+      "merged_prs_90d": 2917,
+      "starter_issues": [
+        {
+          "title": "Add Open Prices in the Footer, as a project",
+          "url": "https://github.com/openfoodfacts/openfoodfacts-explorer/issues/2230",
+          "repo": "openfoodfacts/openfoodfacts-explorer",
+          "created_at": "2026-11-20T12:55:41Z",
+          "comments": 1,
+          "labels": [
+            "\u2728 enhancement",
+            "good first issue",
+            "Footer"
+          ]
+        },
+        {
+          "title": "Unify light and dark mode theming across web components",
+          "url": "https://github.com/openfoodfacts/openfoodfacts-webcomponents/issues/681",
+          "repo": "openfoodfacts/openfoodfacts-webcomponents",
+          "created_at": "2026-10-02T13:31:21Z",
+          "comments": 4,
+          "labels": [
+            "good first issue",
+            "\u263e Dark mode"
+          ]
+        },
+        {
+          "title": "Make the country list, the currency list and the Language lists filterable in Settings",
+          "url": "https://github.com/openfoodfacts/openfoodfacts-explorer/issues/1951",
+          "repo": "openfoodfacts/openfoodfacts-explorer",
+          "created_at": "2026-09-25T10:33:39Z",
+          "comments": 1,
+          "labels": [
+            "\u2728 enhancement",
+            "good first issue",
+            "Settings"
+          ]
+        },
+        {
+          "title": "Add shortlink to Edited product, Photographed products, Added products from the Settings, next to the username",
+          "url": "https://github.com/openfoodfacts/openfoodfacts-explorer/issues/1950",
+          "repo": "openfoodfacts/openfoodfacts-explorer",
+          "created_at": "2026-09-25T10:33:28Z",
+          "comments": 1,
+          "labels": [
+            "\u2728 enhancement",
+            "good first issue",
+            "Settings"
+          ]
+        },
+        {
+          "title": "Compare mode: Add explicit explanation of the NOVA group",
+          "url": "https://github.com/openfoodfacts/openfoodfacts-explorer/issues/1658",
+          "repo": "openfoodfacts/openfoodfacts-explorer",
+          "created_at": "2026-07-26T05:36:00Z",
+          "comments": 3,
+          "labels": [
+            "good first issue",
+            "Compare mode",
+            "Attributes"
+          ]
+        },
+        {
+          "title": "Compare mode: Combine brand/quantity and name in compact header",
+          "url": "https://github.com/openfoodfacts/openfoodfacts-explorer/issues/1659",
+          "repo": "openfoodfacts/openfoodfacts-explorer",
+          "created_at": "2026-07-26T05:36:00Z",
+          "comments": 3,
+          "labels": [
+            "good first issue",
+            "Header",
+            "Compare mode",
+            "Brands"
+          ]
+        },
+        {
+          "title": "Compare mode: Add ingredient list (collapsed by default)",
+          "url": "https://github.com/openfoodfacts/openfoodfacts-explorer/issues/1655",
+          "repo": "openfoodfacts/openfoodfacts-explorer",
+          "created_at": "2026-07-26T05:35:58Z",
+          "comments": 1,
+          "labels": [
+            "good first issue",
+            "Compare mode"
+          ]
+        },
+        {
+          "title": "Compare mode: Make compare mode more visible outside product pages",
+          "url": "https://github.com/openfoodfacts/openfoodfacts-explorer/issues/1651",
+          "repo": "openfoodfacts/openfoodfacts-explorer",
+          "created_at": "2026-07-26T05:35:57Z",
+          "comments": 1,
+          "labels": [
+            "good first issue",
+            "Compare mode"
+          ]
+        },
+        {
+          "title": "Compare mode: Tooltips on hover for drag & close buttons",
+          "url": "https://github.com/openfoodfacts/openfoodfacts-explorer/issues/1652",
+          "repo": "openfoodfacts/openfoodfacts-explorer",
+          "created_at": "2026-07-26T05:35:57Z",
+          "comments": 2,
+          "labels": [
+            "good first issue",
+            "Compare mode"
+          ]
+        },
+        {
+          "title": "Papercuts for the Product page",
+          "url": "https://github.com/openfoodfacts/openfoodfacts-explorer/issues/1558",
+          "repo": "openfoodfacts/openfoodfacts-explorer",
+          "created_at": "2026-06-23T12:18:26Z",
+          "comments": 5,
+          "labels": [
+            "good first issue",
+            "Product page"
+          ]
+        },
+        {
+          "title": "Papercuts for Compare mode",
+          "url": "https://github.com/openfoodfacts/openfoodfacts-explorer/issues/1557",
+          "repo": "openfoodfacts/openfoodfacts-explorer",
+          "created_at": "2026-06-23T12:17:44Z",
+          "comments": 3,
+          "labels": [
+            "good first issue",
+            "Compare mode"
+          ]
+        },
+        {
+          "title": "Settings (papercuts)",
+          "url": "https://github.com/openfoodfacts/openfoodfacts-explorer/issues/1556",
+          "repo": "openfoodfacts/openfoodfacts-explorer",
+          "created_at": "2026-06-23T12:17:09Z",
+          "comments": 7,
+          "labels": [
+            "good first issue",
+            "Food preferences",
+            "Settings"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "name": "Oppia Foundation",
+    "gsoc_slug": "oppia-foundation",
+    "github": "oppia",
+    "bucket": "web-ts",
+    "tagline": "Free platform for interactive, tutor-like lessons",
+    "website": "https://www.oppia.org",
+    "tech_tags": [
+      "Apache Beam",
+      "angular",
+      "google app engine",
+      "python",
+      "typescript"
+    ],
+    "topic_tags": [
+      "ai",
+      "education",
+      "nonprofit",
+      "social impact",
+      "web"
+    ],
+    "gsoc_years": [
+      2024,
+      2025,
+      2026
+    ],
+    "projects_latest_year": 2026,
+    "recent_projects": [
+      "3.1. Improve acceptance test infrastructure",
+      "Support for Lesson Progress Study Guides and Worked Examples",
+      "Streamlining Release Automation",
+      "1.1. Web user feedback",
+      "1.3. Re-design the topic page",
+      "1.2.  Learner assessments"
+    ],
+    "alumni_recent": 20,
+    "github_stats": {
+      "fetched_at": "2026-12-15T07:03:48.063788+00:00",
+      "public_repos": 53,
+      "active_repos_30d": 5,
+      "active_repos_90d": 8,
+      "total_stars": 7577,
+      "open_issues": 2487,
+      "languages": [
+        "Python",
+        "Kotlin"
+      ],
+      "last_push": "2026-12-15T03:09:16+00:00",
+      "good_first_issues_open": 86,
+      "merged_prs_90d": 296,
+      "starter_issues": [
+        {
+          "title": "[Bug] Fix the release process wiki toc",
+          "url": "https://github.com/oppia/oppia-android/issues/6616",
+          "repo": "oppia/oppia-android",
+          "created_at": "2026-12-08T09:56:03Z",
+          "comments": 3,
+          "labels": [
+            "good first issue",
+            "Impact: High",
+            "Work: Low"
+          ]
+        },
+        {
+          "title": "[BUG]: RunAllTests should run full coverage",
+          "url": "https://github.com/oppia/oppia-android/issues/6611",
+          "repo": "oppia/oppia-android",
+          "created_at": "2026-12-07T11:16:34Z",
+          "comments": 2,
+          "labels": [
+            "good first issue",
+            "bug",
+            "Impact: High",
+            "Work: Low"
+          ]
+        },
+        {
+          "title": "[BUG]: Code Coverage Fails on develop",
+          "url": "https://github.com/oppia/oppia-android/issues/6547",
+          "repo": "oppia/oppia-android",
+          "created_at": "2026-11-10T13:22:25Z",
+          "comments": 8,
+          "labels": [
+            "good first issue",
+            "bug",
+            "Impact: High",
+            "Work: Low"
+          ]
+        },
+        {
+          "title": "[BUG]: Navigation control actions are not shown at the bottom of the study guide.",
+          "url": "https://github.com/oppia/oppia-android/issues/6493",
+          "repo": "oppia/oppia-android",
+          "created_at": "2026-10-01T19:07:04Z",
+          "comments": 6,
+          "labels": [
+            "good first issue",
+            "Impact: Medium",
+            "bug",
+            "Work: Low"
+          ]
+        },
+        {
+          "title": "[Enhancement]: No Direct Link To Google Play Provided In Update Prompt",
+          "url": "https://github.com/oppia/oppia-android/issues/6484",
+          "repo": "oppia/oppia-android",
+          "created_at": "2026-09-26T04:55:21Z",
+          "comments": 8,
+          "labels": [
+            "good first issue",
+            "Impact: Low",
+            "enhancement",
+            "Work: Low"
+          ]
+        },
+        {
+          "title": "[Feature Request]: Migrate acceptance tests for voiceover-submitter from Puppeteer to Playwright",
+          "url": "https://github.com/oppia/oppia/issues/26844",
+          "repo": "oppia/oppia",
+          "created_at": "2026-07-19T16:13:48Z",
+          "comments": 15,
+          "labels": [
+            "good first issue",
+            "enhancement",
+            "Impact: Medium",
+            "Work: Medium"
+          ]
+        },
+        {
+          "title": "[Feature Request]: Migrate acceptance tests for translation-submitter from Puppeteer to Playwright",
+          "url": "https://github.com/oppia/oppia/issues/26842",
+          "repo": "oppia/oppia",
+          "created_at": "2026-07-19T16:11:56Z",
+          "comments": 29,
+          "labels": [
+            "good first issue",
+            "enhancement",
+            "Impact: Medium",
+            "Work: Medium"
+          ]
+        },
+        {
+          "title": "[Feature Request]: Migrate acceptance tests for translation-reviewer from Puppeteer to Playwright",
+          "url": "https://github.com/oppia/oppia/issues/26841",
+          "repo": "oppia/oppia",
+          "created_at": "2026-07-19T16:11:09Z",
+          "comments": 18,
+          "labels": [
+            "good first issue",
+            "enhancement",
+            "Impact: Medium",
+            "Work: Medium"
+          ]
+        },
+        {
+          "title": "[Feature Request]: Migrate acceptance tests for translation-coordinator from Puppeteer to Playwright",
+          "url": "https://github.com/oppia/oppia/issues/26840",
+          "repo": "oppia/oppia",
+          "created_at": "2026-07-19T16:10:14Z",
+          "comments": 20,
+          "labels": [
+            "good first issue",
+            "enhancement",
+            "Impact: Medium",
+            "Work: Medium"
+          ]
+        },
+        {
+          "title": "[Feature Request]: Migrate acceptance tests for super-admin from Puppeteer to Playwright",
+          "url": "https://github.com/oppia/oppia/issues/26839",
+          "repo": "oppia/oppia",
+          "created_at": "2026-07-19T16:09:11Z",
+          "comments": 6,
+          "labels": [
+            "good first issue",
+            "enhancement",
+            "Impact: Medium",
+            "Work: Medium"
+          ]
+        },
+        {
+          "title": "[Feature Request]: Migrate acceptance tests for site-moderator from Puppeteer to Playwright",
+          "url": "https://github.com/oppia/oppia/issues/26838",
+          "repo": "oppia/oppia",
+          "created_at": "2026-07-19T16:07:46Z",
+          "comments": 31,
+          "labels": [
+            "good first issue",
+            "enhancement",
+            "Impact: Medium",
+            "Work: Medium"
+          ]
+        },
+        {
+          "title": "[Feature Request]: Migrate acceptance tests for release-coordinator from Puppeteer to Playwright",
+          "url": "https://github.com/oppia/oppia/issues/26837",
+          "repo": "oppia/oppia",
+          "created_at": "2026-07-19T16:07:01Z",
+          "comments": 18,
+          "labels": [
+            "good first issue",
+            "enhancement",
+            "Impact: Medium",
+            "Work: Medium"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "name": "Internet Archive",
+    "gsoc_slug": "internet-archive",
+    "github": "internetarchive",
+    "bucket": "web-ts",
+    "tagline": "Universal Access to All Knowledge",
+    "website": "http://archive.org",
+    "tech_tags": [
+      "elasticsearch",
+      "go",
+      "hadoop",
+      "javascript",
+      "python"
+    ],
+    "topic_tags": [
+      "archiving",
+      "library",
+      "media"
+    ],
+    "gsoc_years": [
+      2024,
+      2025,
+      2026
+    ],
+    "projects_latest_year": 2026,
+    "recent_projects": [
+      "Personalizing the Patron Expereince to Improve Retention and Engagement",
+      "From Messy Subjects to First-Class Genre Tags",
+      "AI-Assisted Wayback Machine Extension Using Client-Side Prompt API"
+    ],
+    "alumni_recent": 10,
+    "github_stats": {
+      "fetched_at": "2026-12-15T07:03:58.538615+00:00",
+      "public_repos": 286,
+      "active_repos_30d": 57,
+      "active_repos_90d": 87,
+      "total_stars": 16485,
+      "open_issues": 1836,
+      "languages": [
+        "TypeScript",
+        "JavaScript",
+        "Python",
+        "HTML",
+        "Go",
+        "Shell"
+      ],
+      "last_push": "2026-12-15T06:13:31+00:00",
+      "good_first_issues_open": 62,
+      "merged_prs_90d": 1835,
+      "starter_issues": [
+        {
+          "title": "Add a /stats/tags page showing how Book Tags grow over time",
+          "url": "https://github.com/internetarchive/openlibrary/issues/14656",
+          "repo": "internetarchive/openlibrary",
+          "created_at": "2026-11-22T08:22:32Z",
+          "comments": 5,
+          "labels": [
+            "Priority: 3",
+            "Good First Issue",
+            "Lead: @mekarpeles",
+            "Theme: Book Tags",
+            "Needs: Response"
+          ]
+        },
+        {
+          "title": "Serve Infogami redirect documents (/type/redirect) from FastAPI",
+          "url": "https://github.com/internetarchive/openlibrary/issues/14385",
+          "repo": "internetarchive/openlibrary",
+          "created_at": "2026-11-11T03:29:05Z",
+          "comments": 3,
+          "labels": [
+            "Priority: 3",
+            "Good First Issue",
+            "Needs: Review",
+            "Affects: Server",
+            "Module: Infogami",
+            "Lead: @RayBB",
+            "Needs: Response",
+            "Theme: Redirects",
+            "Module: FastAPI"
+          ]
+        },
+        {
+          "title": "Long title on community edits page causes styling weirdness",
+          "url": "https://github.com/internetarchive/openlibrary/issues/14323",
+          "repo": "internetarchive/openlibrary",
+          "created_at": "2026-11-09T09:05:02Z",
+          "comments": 8,
+          "labels": [
+            "Good First Issue",
+            "Needs: Review",
+            "Affects: UI",
+            "Priority: 4",
+            "Lead: @lokesh",
+            "Module: CSS"
+          ]
+        },
+        {
+          "title": "Resolve the missing external openlibrary-kb page links (#13835)",
+          "url": "https://github.com/internetarchive/openlibrary/issues/13850",
+          "repo": "internetarchive/openlibrary",
+          "created_at": "2026-10-08T00:53:17Z",
+          "comments": 4,
+          "labels": [
+            "Good First Issue",
+            "Needs: Review",
+            "Type: Subtask of Epic",
+            "Affects: Documentation",
+            "Theme: Development",
+            "Lead: @mekarpeles",
+            "Needs: Response"
+          ]
+        },
+        {
+          "title": "Restore the deleted tag-system pages into docs/tags/ (#13835)",
+          "url": "https://github.com/internetarchive/openlibrary/issues/13847",
+          "repo": "internetarchive/openlibrary",
+          "created_at": "2026-10-08T00:53:11Z",
+          "comments": 4,
+          "labels": [
+            "Good First Issue",
+            "Type: Subtask of Epic",
+            "Affects: Documentation",
+            "Theme: Development",
+            "Needs: Help",
+            "Lead: @mekarpeles"
+          ]
+        },
+        {
+          "title": "Restrict field, What work is this an edition of? to super librarians and admins.",
+          "url": "https://github.com/internetarchive/openlibrary/issues/13648",
+          "repo": "internetarchive/openlibrary",
+          "created_at": "2026-09-16T09:38:19Z",
+          "comments": 6,
+          "labels": [
+            "Good First Issue",
+            "Theme: Editing",
+            "Affects: UI",
+            "Priority: 2",
+            "Affects: Data",
+            "Affects: Librarians",
+            "Lead: @cdrini",
+            "Needs: Response"
+          ]
+        },
+        {
+          "title": "Allow mend to fix open Zstandard files",
+          "url": "https://github.com/internetarchive/gowarc/issues/148",
+          "repo": "internetarchive/gowarc",
+          "created_at": "2025-10-07T00:21:47Z",
+          "comments": 0,
+          "labels": [
+            "enhancement",
+            "good first issue"
+          ]
+        },
+        {
+          "title": "Auto-select language if the typed input exactly matches a valid option",
+          "url": "https://github.com/internetarchive/openlibrary/issues/10701",
+          "repo": "internetarchive/openlibrary",
+          "created_at": "2025-04-21T09:56:09Z",
+          "comments": 3,
+          "labels": [
+            "Priority: 3",
+            "Good First Issue",
+            "Theme: Editing",
+            "Needs: Breakdown",
+            "Needs: Response",
+            "Lead: @lokesh"
+          ]
+        },
+        {
+          "title": "Zeno doesn't start with get list and an empty line in list",
+          "url": "https://github.com/internetarchive/Zeno/issues/146",
+          "repo": "internetarchive/Zeno",
+          "created_at": "2024-09-09T12:02:12Z",
+          "comments": 6,
+          "labels": [
+            "bug",
+            "good first issue",
+            "P2"
+          ]
+        },
+        {
+          "title": "Allow specifying proxies per TLD",
+          "url": "https://github.com/internetarchive/Zeno/issues/136",
+          "repo": "internetarchive/Zeno",
+          "created_at": "2024-08-21T08:44:55Z",
+          "comments": 6,
+          "labels": [
+            "enhancement",
+            "good first issue",
+            "P4"
+          ]
+        },
+        {
+          "title": "Community Batch Import Request: arabooks",
+          "url": "https://github.com/internetarchive/openlibrary/issues/9726",
+          "repo": "internetarchive/openlibrary",
+          "created_at": "2024-08-11T05:48:28Z",
+          "comments": 27,
+          "labels": [
+            "Priority: 3",
+            "Good First Issue",
+            "Lead: @mekarpeles",
+            "Bot Request",
+            "Type: Import Request"
+          ]
+        },
+        {
+          "title": "Import https://open.umn.edu/opentextbooks Open Text books",
+          "url": "https://github.com/internetarchive/openlibrary/issues/8551",
+          "repo": "internetarchive/openlibrary",
+          "created_at": "2023-11-21T17:45:51Z",
+          "comments": 25,
+          "labels": [
+            "Priority: 3",
+            "Good First Issue",
+            "Needs: Review",
+            "Lead: @mekarpeles",
+            "Lead: @cdrini",
+            "Theme: Trusted Book Providers",
+            "Type: Import Request"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "name": "MetaBrainz Foundation Inc",
+    "gsoc_slug": "metabrainz-foundation-inc",
+    "github": "metabrainz",
+    "bucket": "web-ts",
+    "tagline": "Open music / book metadata, music recommendations",
+    "website": "https://metabrainz.org",
+    "tech_tags": [
+      "machine learning",
+      "perl",
+      "postgres",
+      "python",
+      "spark"
+    ],
+    "topic_tags": [
+      "books",
+      "machine learning",
+      "music",
+      "music social network",
+      "open data"
+    ],
+    "gsoc_years": [
+      2024,
+      2025,
+      2026
+    ],
+    "projects_latest_year": 2026,
+    "recent_projects": [
+      "Modernize search storage format for the MusicBrainz database",
+      "Set Up BookBrainz for Internationalization",
+      "Compose Multiplatform Migration of ListenBrainz-Android",
+      "Development of a new Calibre plugin for BookBrainz",
+      "Playlists Sorting and Organization",
+      "Integrate MusicBrainz events into ListenBrainz"
+    ],
+    "alumni_recent": 21,
+    "github_stats": {
+      "fetched_at": "2026-12-15T07:04:10.172533+00:00",
+      "public_repos": 196,
+      "active_repos_30d": 35,
+      "active_repos_90d": 50,
+      "total_stars": 10140,
+      "open_issues": 90,
+      "languages": [
+        "Python",
+        "Dockerfile",
+        "Shell",
+        "Jinja",
+        "Rust",
+        "Java"
+      ],
+      "last_push": "2026-12-15T06:14:01+00:00",
+      "good_first_issues_open": 3,
+      "merged_prs_90d": 809,
+      "starter_issues": [
+        {
+          "title": "Feature Request: Android Homescreen Widget",
+          "url": "https://github.com/metabrainz/listenbrainz-mobile/issues/676",
+          "repo": "metabrainz/listenbrainz-mobile",
+          "created_at": "2026-01-15T22:28:08Z",
+          "comments": 7,
+          "labels": [
+            "enhancement",
+            "good first issue"
+          ]
+        },
+        {
+          "title": "Add \"thank you\" events to feed",
+          "url": "https://github.com/metabrainz/listenbrainz-mobile/issues/596",
+          "repo": "metabrainz/listenbrainz-mobile",
+          "created_at": "2025-10-18T13:57:45Z",
+          "comments": 20,
+          "labels": [
+            "enhancement",
+            "good first issue"
+          ]
+        },
+        {
+          "title": "[FR] Submit like/dislike",
+          "url": "https://github.com/metabrainz/listenbrainz-mobile/issues/579",
+          "repo": "metabrainz/listenbrainz-mobile",
+          "created_at": "2025-09-05T10:05:17Z",
+          "comments": 9,
+          "labels": [
+            "enhancement",
+            "good first issue"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "name": "Wikimedia Foundation",
+    "gsoc_slug": "wikimedia-foundation-nd",
+    "github": "wikimedia",
+    "bucket": "web-ts",
+    "tagline": "Bringing free educational content to the world",
+    "website": "http://wikimediafoundation.org/",
+    "tech_tags": [
+      "Phyton",
+      "css",
+      "html",
+      "javascript",
+      "php"
+    ],
+    "topic_tags": [
+      "i18n",
+      "mediawiki",
+      "semantic web",
+      "wikimedia",
+      "wikipedia"
+    ],
+    "gsoc_years": [
+      2024,
+      2026
+    ],
+    "projects_latest_year": 2026,
+    "recent_projects": [
+      "Implement lossless JPG transformations in the Commons Android App",
+      "CampWiz Nxt Redesign",
+      "Montage Improvements",
+      "Enhancing Wikisource Bulk OCR User Controls and Feedback Modal",
+      "GSoC 2026: Programs & Events Dashboard \u2014 System-Wide Metrics and Data Downloads - Lakshita Jain",
+      "Scribe Conjugation Application Development"
+    ],
+    "alumni_recent": 17,
+    "github_stats": {
+      "fetched_at": "2026-12-15T07:04:19.489574+00:00",
+      "public_repos": 1968,
+      "active_repos_30d": 100,
+      "active_repos_90d": 100,
+      "total_stars": 6900,
+      "open_issues": 3,
+      "languages": [
+        "PHP",
+        "JavaScript",
+        "Puppet",
+        "Python",
+        "Less",
+        "Shell"
+      ],
+      "last_push": "2026-12-15T06:45:28+00:00",
+      "good_first_issues_open": 0,
+      "merged_prs_90d": 849,
+      "starter_issues": []
+    }
+  },
+  {
+    "name": "CNCF",
+    "gsoc_slug": "cncf",
+    "github": "cncf",
+    "bucket": "go-cloud",
+    "tagline": "Building sustainable ecosystems for cloud native",
+    "website": "https://cncf.io",
+    "tech_tags": [
+      "OpenTelemetry",
+      "envoy",
+      "kubernetes",
+      "prometheus"
+    ],
+    "topic_tags": [
+      "cloud",
+      "cloud native",
+      "observability"
+    ],
+    "gsoc_years": [
+      2024,
+      2025,
+      2026
+    ],
+    "projects_latest_year": 2026,
+    "recent_projects": [
+      "Benchmarking and Performance Evaluation of Inference Routing Extensions in kgateway",
+      "Alternative Progressive Delivery for Deployment in OpenKruise Rollout",
+      "Reactive Agents with Drasi & Dapr",
+      "Demonstrating Kpt Configuration-as-Data with the OpenTelemetry Demo",
+      "OSCAL Document Signing and Verification in compliance-trestle"
+    ],
+    "alumni_recent": 27,
+    "github_stats": {
+      "fetched_at": "2026-12-15T07:04:28.901860+00:00",
+      "public_repos": 175,
+      "active_repos_30d": 45,
+      "active_repos_90d": 58,
+      "total_stars": 32040,
+      "open_issues": 1084,
+      "languages": [
+        "Go",
+        "JavaScript",
+        "Shell",
+        "Rust",
+        "TypeScript",
+        "HTML"
+      ],
+      "last_push": "2026-12-15T06:01:58+00:00",
+      "good_first_issues_open": 21,
+      "merged_prs_90d": 2610,
+      "starter_issues": [
+        {
+          "title": "Charter link is 404",
+          "url": "https://github.com/cncf/tag-contributor-strategy/issues/762",
+          "repo": "cncf/tag-contributor-strategy",
+          "created_at": "2025-02-03T00:08:18Z",
+          "comments": 1,
+          "labels": [
+            "good first issue",
+            "help wanted"
+          ]
+        },
+        {
+          "title": "[Analytics] Document alternative analytics platforms available to projects, and offer guidelines",
+          "url": "https://github.com/cncf/techdocs/issues/283",
+          "repo": "cncf/techdocs",
+          "created_at": "2024-12-16T23:28:20Z",
+          "comments": 1,
+          "labels": [
+            "documentation",
+            "good first issue",
+            "help wanted",
+            "stage/010-actionable",
+            "stage/stalled"
+          ]
+        },
+        {
+          "title": "[ru] Localize `Service` into Russian",
+          "url": "https://github.com/cncf/glossary/issues/3334",
+          "repo": "cncf/glossary",
+          "created_at": "2024-10-17T16:51:15Z",
+          "comments": 2,
+          "labels": [
+            "good first issue",
+            "lang/ru"
+          ]
+        },
+        {
+          "title": "[Suggestion] Working Group Landing Page",
+          "url": "https://github.com/cncf/tag-security/issues/1354",
+          "repo": "cncf/tag-security",
+          "created_at": "2024-08-23T20:39:00Z",
+          "comments": 4,
+          "labels": [
+            "good first issue",
+            "suggestion",
+            "inactive",
+            "website"
+          ]
+        },
+        {
+          "title": "[ru] Localize `Portability`",
+          "url": "https://github.com/cncf/glossary/issues/3265",
+          "repo": "cncf/glossary",
+          "created_at": "2024-08-04T14:07:01Z",
+          "comments": 1,
+          "labels": [
+            "good first issue",
+            "lang/ru"
+          ]
+        },
+        {
+          "title": "[es] A report to track and reflect updates of English content",
+          "url": "https://github.com/cncf/glossary/issues/3222",
+          "repo": "cncf/glossary",
+          "created_at": "2024-07-15T21:15:12Z",
+          "comments": 0,
+          "labels": [
+            "good first issue",
+            "lang/es",
+            "outdated"
+          ]
+        },
+        {
+          "title": "Automation of tag-app-delivery repo",
+          "url": "https://github.com/cncf/tag-app-delivery/issues/566",
+          "repo": "cncf/tag-app-delivery",
+          "created_at": "2024-02-27T16:39:27Z",
+          "comments": 3,
+          "labels": [
+            "good first issue",
+            "tag-discuss"
+          ]
+        },
+        {
+          "title": "Document how we use GitHub labels",
+          "url": "https://github.com/cncf/tag-app-delivery/issues/405",
+          "repo": "cncf/tag-app-delivery",
+          "created_at": "2023-05-03T20:33:01Z",
+          "comments": 0,
+          "labels": [
+            "good first issue",
+            "tag-admin"
+          ]
+        },
+        {
+          "title": "Create docs localization guide",
+          "url": "https://github.com/cncf/techdocs/issues/153",
+          "repo": "cncf/techdocs",
+          "created_at": "2022-11-03T00:36:51Z",
+          "comments": 3,
+          "labels": [
+            "good first issue",
+            "help wanted",
+            "stage/010-actionable",
+            "stage/stalled"
+          ]
+        },
+        {
+          "title": "Complete gRPC.io domain ownership transfer to LF",
+          "url": "https://github.com/cncf/techdocs/issues/151",
+          "repo": "cncf/techdocs",
+          "created_at": "2022-11-01T14:41:38Z",
+          "comments": 5,
+          "labels": [
+            "good first issue",
+            "help wanted",
+            "p1-high",
+            "stage/010-actionable",
+            "stage/stalled"
+          ]
+        },
+        {
+          "title": "Implement autogenerated mocks for GraphQL API from schema",
+          "url": "https://github.com/cncf/landscape-graph/issues/103",
+          "repo": "cncf/landscape-graph",
+          "created_at": "2022-09-03T20:16:44Z",
+          "comments": 5,
+          "labels": [
+            "good first issue",
+            "help wanted",
+            "e2-days",
+            "data"
+          ]
+        },
+        {
+          "title": "Create documentation site (GitHub Pages or Netlify) using Docusaurus",
+          "url": "https://github.com/cncf/landscape-graph/issues/97",
+          "repo": "cncf/landscape-graph",
+          "created_at": "2022-08-20T04:30:27Z",
+          "comments": 7,
+          "labels": [
+            "documentation",
+            "enhancement",
+            "good first issue",
+            "help wanted",
+            "p1-high",
+            "project-infra"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "name": "Meshery",
+    "gsoc_slug": "meshery",
+    "github": "meshery",
+    "bucket": "go-cloud",
+    "tagline": "the extensible, collaborative, Kubernetes manager",
+    "website": "https://meshery.io",
+    "tech_tags": [
+      "ai",
+      "golang",
+      "javascript",
+      "kubernetes",
+      "visual design"
+    ],
+    "topic_tags": [
+      "Platform Engineering",
+      "cloud native infrastructure",
+      "collaboration",
+      "devops",
+      "infrastructure as design"
+    ],
+    "gsoc_years": [
+      2025,
+      2026
+    ],
+    "projects_latest_year": 2026,
+    "recent_projects": [
+      "Scaling the Meshery Ecosystem",
+      "New Meshery Nighthawk Adapter",
+      "Expanding and Refining AWS Service Relationships in Meshery",
+      "Graph Database Integration",
+      "Graph Database Integration"
+    ],
+    "alumni_recent": 7,
+    "github_stats": {
+      "fetched_at": "2026-12-15T07:04:39.263725+00:00",
+      "public_repos": 17,
+      "active_repos_30d": 15,
+      "active_repos_90d": 15,
+      "total_stars": 14362,
+      "open_issues": 1932,
+      "languages": [
+        "Go",
+        "JavaScript",
+        "HTML",
+        "TypeScript",
+        "Makefile"
+      ],
+      "last_push": "2026-12-15T06:47:24+00:00",
+      "good_first_issues_open": 66,
+      "merged_prs_90d": 1842,
+      "starter_issues": [
+        {
+          "title": "[Docs] Clarify OpenAPI and CUE usage in Model Schema documentation",
+          "url": "https://github.com/meshery/meshery/issues/25618",
+          "repo": "meshery/meshery",
+          "created_at": "2026-12-14T10:32:10Z",
+          "comments": 7,
+          "labels": [
+            "help wanted",
+            "good first issue",
+            "area/docs",
+            "language/markdown",
+            "framework/hugo"
+          ]
+        },
+        {
+          "title": "[Docs] Update Meshery Operator CRDs reference to include v1alpha2 support",
+          "url": "https://github.com/meshery/meshery/issues/25591",
+          "repo": "meshery/meshery",
+          "created_at": "2026-12-14T00:55:24Z",
+          "comments": 3,
+          "labels": [
+            "help wanted",
+            "good first issue",
+            "area/docs",
+            "language/markdown",
+            "framework/hugo"
+          ]
+        },
+        {
+          "title": "[Docs] Update outdated loading message persistence instructions in UI extensibility guide",
+          "url": "https://github.com/meshery/meshery/issues/25578",
+          "repo": "meshery/meshery",
+          "created_at": "2026-12-13T15:52:23Z",
+          "comments": 2,
+          "labels": [
+            "help wanted",
+            "good first issue",
+            "area/docs",
+            "language/markdown",
+            "framework/hugo"
+          ]
+        },
+        {
+          "title": "[Server] Return HTTP 400 for malformed pattern_file in PatternFileHandler",
+          "url": "https://github.com/meshery/meshery/issues/25577",
+          "repo": "meshery/meshery",
+          "created_at": "2026-12-13T15:37:43Z",
+          "comments": 2,
+          "labels": [
+            "help wanted",
+            "good first issue",
+            "language/go"
+          ]
+        },
+        {
+          "title": "[Accessibility] Catalog help cannot be opened with the keyboard",
+          "url": "https://github.com/meshery/meshery.io/issues/3364",
+          "repo": "meshery/meshery.io",
+          "created_at": "2026-12-03T18:06:25Z",
+          "comments": 5,
+          "labels": [
+            "good first issue"
+          ]
+        },
+        {
+          "title": "[UI/UX] Update outdated Docker branding assets across Meshery website",
+          "url": "https://github.com/meshery/meshery.io/issues/3361",
+          "repo": "meshery/meshery.io",
+          "created_at": "2026-12-03T14:38:47Z",
+          "comments": 9,
+          "labels": [
+            "good first issue",
+            "help wanted",
+            "language/javascript",
+            "framework/jekyll",
+            "language/markdown",
+            "area/website",
+            "language/css"
+          ]
+        },
+        {
+          "title": "Fix Desktop Navigation Dropdown Background Styling in Light Mode",
+          "url": "https://github.com/meshery/meshery.io/issues/3278",
+          "repo": "meshery/meshery.io",
+          "created_at": "2026-11-24T21:22:30Z",
+          "comments": 1,
+          "labels": [
+            "kind/bug",
+            "good first issue",
+            "help wanted"
+          ]
+        },
+        {
+          "title": "[UI] Extensions page shows \"Unable to fetch list of adapters\" when the server returns no adapters",
+          "url": "https://github.com/meshery/meshery/issues/24242",
+          "repo": "meshery/meshery",
+          "created_at": "2026-11-24T07:01:59Z",
+          "comments": 10,
+          "labels": [
+            "kind/bug",
+            "help wanted",
+            "good first issue",
+            "language/javascript",
+            "component/ui",
+            "framework/react"
+          ]
+        },
+        {
+          "title": "Fix Button Text Visibility and Contrast in Mailing List Cards on the MLH Page",
+          "url": "https://github.com/meshery/meshery.io/issues/3260",
+          "repo": "meshery/meshery.io",
+          "created_at": "2026-11-24T05:37:59Z",
+          "comments": 12,
+          "labels": [
+            "kind/bug",
+            "good first issue",
+            "help wanted"
+          ]
+        },
+        {
+          "title": "[mesheryctl] system dashboard panics when the external endpoint is unavailable",
+          "url": "https://github.com/meshery/meshery/issues/24135",
+          "repo": "meshery/meshery",
+          "created_at": "2026-11-22T14:09:58Z",
+          "comments": 6,
+          "labels": [
+            "kind/bug",
+            "good first issue",
+            "component/mesheryctl",
+            "language/go"
+          ]
+        },
+        {
+          "title": "[CI] Add a structured vulnerability report form",
+          "url": "https://github.com/meshery/meshkit/issues/1183",
+          "repo": "meshery/meshkit",
+          "created_at": "2026-11-19T20:25:30Z",
+          "comments": 4,
+          "labels": [
+            "area/ci",
+            "good first issue",
+            "help wanted",
+            "area/devops"
+          ]
+        },
+        {
+          "title": "[CI] Add a structured vulnerability report form",
+          "url": "https://github.com/meshery/meshery/issues/23981",
+          "repo": "meshery/meshery",
+          "created_at": "2026-11-19T20:11:19Z",
+          "comments": 19,
+          "labels": [
+            "help wanted",
+            "good first issue",
+            "area/ci",
+            "area/devops"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "name": "KubeVirt",
+    "gsoc_slug": "kubevirt",
+    "github": "kubevirt",
+    "bucket": "go-cloud",
+    "tagline": "Building a virtualization API for Kubernetes",
+    "website": "https://kubevirt.io",
+    "tech_tags": [
+      "golang",
+      "grpc"
+    ],
+    "topic_tags": [
+      "containers",
+      "kubernetes",
+      "virtualization"
+    ],
+    "gsoc_years": [
+      2024,
+      2025,
+      2026
+    ],
+    "projects_latest_year": 2026,
+    "recent_projects": [
+      "Adapting k8s.io/apiserver in KubeVirt"
+    ],
+    "alumni_recent": 3,
+    "github_stats": {
+      "fetched_at": "2026-12-15T07:04:49.763286+00:00",
+      "public_repos": 112,
+      "active_repos_30d": 52,
+      "active_repos_90d": 58,
+      "total_stars": 9616,
+      "open_issues": 604,
+      "languages": [
+        "Go",
+        "Shell",
+        "HTML",
+        "Python",
+        "Makefile",
+        "Dockerfile"
+      ],
+      "last_push": "2026-12-15T07:04:32+00:00",
+      "good_first_issues_open": 4,
+      "merged_prs_90d": 1974,
+      "starter_issues": [
+        {
+          "title": "push-test-metrics: hard coded periodic names",
+          "url": "https://github.com/kubevirt/project-infra/issues/4802",
+          "repo": "kubevirt/project-infra",
+          "created_at": "2026-03-09T11:52:11Z",
+          "comments": 11,
+          "labels": [
+            "help wanted",
+            "kind/bug",
+            "lifecycle/stale",
+            "triage/accepted",
+            "good first issue",
+            "priority/backlog"
+          ]
+        },
+        {
+          "title": "Move useful icons to more visible area of website",
+          "url": "https://github.com/kubevirt/kubevirt.github.io/issues/995",
+          "repo": "kubevirt/kubevirt.github.io",
+          "created_at": "2025-10-07T13:53:54Z",
+          "comments": 13,
+          "labels": [
+            "kind/enhancement",
+            "good first issue"
+          ]
+        },
+        {
+          "title": "Lab 1 should include additional info on guest console logs",
+          "url": "https://github.com/kubevirt/kubevirt.github.io/issues/961",
+          "repo": "kubevirt/kubevirt.github.io",
+          "created_at": "2024-07-29T11:31:42Z",
+          "comments": 2,
+          "labels": [
+            "lifecycle/frozen",
+            "good first issue"
+          ]
+        },
+        {
+          "title": "Labs - Experiment with CDI Outdated",
+          "url": "https://github.com/kubevirt/kubevirt.github.io/issues/948",
+          "repo": "kubevirt/kubevirt.github.io",
+          "created_at": "2024-06-08T16:54:35Z",
+          "comments": 4,
+          "labels": [
+            "lifecycle/frozen",
+            "good-first-issue",
+            "good first issue"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "name": "OpenWISP",
+    "gsoc_slug": "openwisp",
+    "github": "openwisp",
+    "bucket": "go-cloud",
+    "tagline": "The Hackable Network Management System",
+    "website": "https://openwisp.org",
+    "tech_tags": [
+      "django",
+      "javascript",
+      "lua",
+      "openwrt",
+      "python"
+    ],
+    "topic_tags": [
+      "network management system",
+      "networking",
+      "sdn",
+      "vpn",
+      "wifi"
+    ],
+    "gsoc_years": [
+      2024,
+      2025,
+      2026
+    ],
+    "projects_latest_year": 2026,
+    "recent_projects": [
+      "Mass Commands",
+      "Persistent & Scheduled Firmware Upgrades",
+      "X.509 Certificate Generator Templates",
+      "Add more timeseries database clients to OpenWISP Monitoring",
+      "Automatic Extraction of OpenWrt Firmware Image Metadata"
+    ],
+    "alumni_recent": 11,
+    "github_stats": {
+      "fetched_at": "2026-12-15T07:04:59.410637+00:00",
+      "public_repos": 95,
+      "active_repos_30d": 46,
+      "active_repos_90d": 46,
+      "total_stars": 6961,
+      "open_issues": 479,
+      "languages": [
+        "Python",
+        "JavaScript",
+        "Lua",
+        "Jinja",
+        "Shell",
+        "HTML"
+      ],
+      "last_push": "2026-12-14T21:31:51+00:00",
+      "good_first_issues_open": 13,
+      "merged_prs_90d": 852,
+      "starter_issues": [
+        {
+          "title": "[feature] Add CHROMEDRIVER_LOG env var to enable logfile in get_chrome_webdriver",
+          "url": "https://github.com/openwisp/openwisp-utils/issues/717",
+          "repo": "openwisp/openwisp-utils",
+          "created_at": "2026-07-10T13:49:37Z",
+          "comments": 8,
+          "labels": [
+            "enhancement",
+            "good first issue"
+          ]
+        },
+        {
+          "title": "[chores] Use theme colors from openwisp-utils variables",
+          "url": "https://github.com/openwisp/openwisp-monitoring/issues/720",
+          "repo": "openwisp/openwisp-monitoring",
+          "created_at": "2025-11-17T13:09:51Z",
+          "comments": 10,
+          "labels": [
+            "enhancement",
+            "good first issue"
+          ]
+        },
+        {
+          "title": "[bug] REST API: device monitoring API mentions unused fields \"example\" and \"Model\"",
+          "url": "https://github.com/openwisp/openwisp-monitoring/issues/716",
+          "repo": "openwisp/openwisp-monitoring",
+          "created_at": "2025-10-31T14:49:17Z",
+          "comments": 13,
+          "labels": [
+            "bug",
+            "good first issue"
+          ]
+        },
+        {
+          "title": "[bug] Dashboard API filters not shown in API docs/browsable API",
+          "url": "https://github.com/openwisp/openwisp-monitoring/issues/715",
+          "repo": "openwisp/openwisp-monitoring",
+          "created_at": "2025-10-31T14:45:56Z",
+          "comments": 12,
+          "labels": [
+            "bug",
+            "good first issue"
+          ]
+        },
+        {
+          "title": "[change] Load netjsongraph.js from openwisp-utils",
+          "url": "https://github.com/openwisp/openwisp-monitoring/issues/710",
+          "repo": "openwisp/openwisp-monitoring",
+          "created_at": "2025-10-15T17:51:46Z",
+          "comments": 1,
+          "labels": [
+            "enhancement",
+            "good first issue",
+            "dependencies"
+          ]
+        },
+        {
+          "title": "[feature] Add netjsongraph static files for reusable inclusion",
+          "url": "https://github.com/openwisp/openwisp-utils/issues/517",
+          "repo": "openwisp/openwisp-utils",
+          "created_at": "2025-10-15T17:48:20Z",
+          "comments": 7,
+          "labels": [
+            "enhancement",
+            "good first issue"
+          ]
+        },
+        {
+          "title": "[bug] Avoid redundant leaflet JS in netjsongraph.js bundle, reuse django-leaflet",
+          "url": "https://github.com/openwisp/openwisp-monitoring/issues/709",
+          "repo": "openwisp/openwisp-monitoring",
+          "created_at": "2025-10-15T17:46:20Z",
+          "comments": 6,
+          "labels": [
+            "bug",
+            "good first issue",
+            "dependencies"
+          ]
+        },
+        {
+          "title": "[feature] Automate generation of client/test-translation.json from .po files",
+          "url": "https://github.com/openwisp/openwisp-wifi-login-pages/issues/902",
+          "repo": "openwisp/openwisp-wifi-login-pages",
+          "created_at": "2025-07-25T16:45:15Z",
+          "comments": 8,
+          "labels": [
+            "enhancement",
+            "good first issue"
+          ]
+        },
+        {
+          "title": "[feature] Enable nginx_status",
+          "url": "https://github.com/openwisp/ansible-openwisp2/issues/515",
+          "repo": "openwisp/ansible-openwisp2",
+          "created_at": "2025-05-12T08:31:27Z",
+          "comments": 9,
+          "labels": [
+            "enhancement",
+            "good first issue",
+            "Hacktoberfest"
+          ]
+        },
+        {
+          "title": "[bug] Notification verb is saved in database",
+          "url": "https://github.com/openwisp/openwisp-notifications/issues/334",
+          "repo": "openwisp/openwisp-notifications",
+          "created_at": "2025-02-12T11:39:25Z",
+          "comments": 8,
+          "labels": [
+            "bug",
+            "good first issue"
+          ]
+        },
+        {
+          "title": "[change] Instead of reloading supervisor after changes, restart only the affected process",
+          "url": "https://github.com/openwisp/ansible-openwisp-wifi-login-pages/issues/38",
+          "repo": "openwisp/ansible-openwisp-wifi-login-pages",
+          "created_at": "2024-03-20T17:42:41Z",
+          "comments": 7,
+          "labels": [
+            "good first issue"
+          ]
+        },
+        {
+          "title": "[change] Instead of reloading supervisor after changes, restart only the affected process",
+          "url": "https://github.com/openwisp/ansible-wireguard-openwisp/issues/47",
+          "repo": "openwisp/ansible-wireguard-openwisp",
+          "created_at": "2024-03-20T17:38:39Z",
+          "comments": 6,
+          "labels": [
+            "good first issue"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "name": "The Rust Foundation",
+    "gsoc_slug": "the-rust-foundation",
+    "github": "rust-lang",
+    "bucket": "systems",
+    "tagline": "A language empowering everyone",
+    "website": "https://www.rust-lang.org",
+    "tech_tags": [
+      "python",
+      "rust"
+    ],
+    "topic_tags": [
+      "compilers",
+      "programming languages"
+    ],
+    "gsoc_years": [
+      2024,
+      2025,
+      2026
+    ],
+    "projects_latest_year": 2026,
+    "recent_projects": [
+      "libc: transition differing bit-width time and offset variants and deprecate bug-prone constants",
+      "Port std::arch test suite to rust-lang/rust",
+      "Migrating rust-analyzer assists to SyntaxEditor",
+      "Improving Ergonomics and Safety of serialport-rs",
+      "Bringing autodiff and offload into Rust CI",
+      "Implementing impl and mut restrictions"
+    ],
+    "alumni_recent": 40,
+    "github_stats": {
+      "fetched_at": "2026-12-15T07:05:09.343039+00:00",
+      "public_repos": 248,
+      "active_repos_30d": 94,
+      "active_repos_90d": 100,
+      "total_stars": 363447,
+      "open_issues": 24216,
+      "languages": [
+        "Rust",
+        "Python",
+        "JavaScript",
+        "LLVM",
+        "C++",
+        "Shell"
+      ],
+      "last_push": "2026-12-15T07:05:00+00:00",
+      "good_first_issues_open": 216,
+      "merged_prs_90d": 7346,
+      "starter_issues": [
+        {
+          "title": "Prohibit boolean and with true",
+          "url": "https://github.com/rust-lang/rust-clippy/issues/18246",
+          "repo": "rust-lang/rust-clippy",
+          "created_at": "2026-12-13T08:42:28Z",
+          "comments": 4,
+          "labels": [
+            "C-bug",
+            "good first issue",
+            "I-false-negative"
+          ]
+        },
+        {
+          "title": "Prohibit boolean or with false",
+          "url": "https://github.com/rust-lang/rust-clippy/issues/18245",
+          "repo": "rust-lang/rust-clippy",
+          "created_at": "2026-12-13T08:39:42Z",
+          "comments": 5,
+          "labels": [
+            "C-bug",
+            "good first issue",
+            "I-false-negative"
+          ]
+        },
+        {
+          "title": "`double_comparisons` suggests `a != b` for `a < b || a > b` on floats, which changes the result for NaN",
+          "url": "https://github.com/rust-lang/rust-clippy/issues/18214",
+          "repo": "rust-lang/rust-clippy",
+          "created_at": "2026-12-05T14:39:12Z",
+          "comments": 9,
+          "labels": [
+            "C-bug",
+            "good first issue",
+            "L-complexity",
+            "I-false-positive",
+            "I-suggestion-causes-bug"
+          ]
+        },
+        {
+          "title": "Prohibit boolean xor with `false`",
+          "url": "https://github.com/rust-lang/rust-clippy/issues/18180",
+          "repo": "rust-lang/rust-clippy",
+          "created_at": "2026-12-01T04:43:55Z",
+          "comments": 5,
+          "labels": [
+            "good first issue",
+            "A-lint"
+          ]
+        },
+        {
+          "title": "redundant_clone: false positive on `to_path_buf()` / `to_os_string()` when the copy is moved or mutated",
+          "url": "https://github.com/rust-lang/rust-clippy/issues/18169",
+          "repo": "rust-lang/rust-clippy",
+          "created_at": "2026-11-29T02:47:19Z",
+          "comments": 4,
+          "labels": [
+            "C-bug",
+            "good first issue",
+            "I-suggestion-causes-error",
+            "I-false-positive",
+            "L-nursery"
+          ]
+        },
+        {
+          "title": "Suggest bool::toggle() instead of manual boolean negation",
+          "url": "https://github.com/rust-lang/rust-clippy/issues/18094",
+          "repo": "rust-lang/rust-clippy",
+          "created_at": "2026-11-18T12:55:45Z",
+          "comments": 8,
+          "labels": [
+            "good first issue",
+            "A-lint",
+            "L-style",
+            "L-suspicious"
+          ]
+        },
+        {
+          "title": "`disallowed_methods` fires inside a macro defined in another crate, where the calling crate cannot change the code",
+          "url": "https://github.com/rust-lang/rust-clippy/issues/18043",
+          "repo": "rust-lang/rust-clippy",
+          "created_at": "2026-11-11T12:35:29Z",
+          "comments": 4,
+          "labels": [
+            "C-bug",
+            "good first issue",
+            "I-false-positive"
+          ]
+        },
+        {
+          "title": "fixes don't check that spans balance braces/parens when macros appear",
+          "url": "https://github.com/rust-lang/rust-clippy/issues/18018",
+          "repo": "rust-lang/rust-clippy",
+          "created_at": "2026-11-07T22:54:45Z",
+          "comments": 3,
+          "labels": [
+            "good first issue",
+            "C-tracking-issue",
+            "I-suggestion-causes-error"
+          ]
+        },
+        {
+          "title": "`assert_is_empty` could catch `LinkedList`",
+          "url": "https://github.com/rust-lang/rust-clippy/issues/17938",
+          "repo": "rust-lang/rust-clippy",
+          "created_at": "2026-10-27T21:13:16Z",
+          "comments": 3,
+          "labels": [
+            "C-bug",
+            "good first issue",
+            "I-false-negative"
+          ]
+        },
+        {
+          "title": "`assert_is_empty` could catch `HashSet`",
+          "url": "https://github.com/rust-lang/rust-clippy/issues/17937",
+          "repo": "rust-lang/rust-clippy",
+          "created_at": "2026-10-27T21:11:42Z",
+          "comments": 7,
+          "labels": [
+            "C-bug",
+            "good first issue",
+            "I-false-negative"
+          ]
+        },
+        {
+          "title": "`assert_is_empty` could catch `HashMap`",
+          "url": "https://github.com/rust-lang/rust-clippy/issues/17936",
+          "repo": "rust-lang/rust-clippy",
+          "created_at": "2026-10-27T21:09:34Z",
+          "comments": 8,
+          "labels": [
+            "C-bug",
+            "good first issue",
+            "I-false-negative"
+          ]
+        },
+        {
+          "title": "`assert_is_empty` could catch `BTreeSet`",
+          "url": "https://github.com/rust-lang/rust-clippy/issues/17934",
+          "repo": "rust-lang/rust-clippy",
+          "created_at": "2026-10-27T21:04:46Z",
+          "comments": 2,
+          "labels": [
+            "C-bug",
+            "good first issue",
+            "I-false-negative"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "name": "LLVM Compiler Infrastructure",
+    "gsoc_slug": "llvm-compiler-infrastructure",
+    "github": "llvm",
+    "bucket": "systems",
+    "tagline": "LLVM Compiler Infrastructure",
+    "website": "http://www.llvm.org",
+    "tech_tags": [
+      "c++",
+      "clang",
+      "llvm",
+      "mlir"
+    ],
+    "topic_tags": [
+      "compilers",
+      "development tools",
+      "libraries"
+    ],
+    "gsoc_years": [
+      2024,
+      2025,
+      2026
+    ],
+    "projects_latest_year": 2026,
+    "recent_projects": [
+      "Use LLVM libc math routines for compiler-rt floating point routines",
+      "Upstreaming -fbounds-safety",
+      "CIR Combine: Cross-Boundary Analysis for Heterogeneous CUDA/HIP Compilation",
+      "Improving lit",
+      "Extending Clang API Notes for C++:  Overload-Specific Annotations for Ordinary Methods",
+      "Enable float80/float128 on Unsupported Targets for LLVM libc"
+    ],
+    "alumni_recent": 36,
+    "github_stats": {
+      "fetched_at": "2026-12-15T07:05:21.044131+00:00",
+      "public_repos": 45,
+      "active_repos_30d": 19,
+      "active_repos_90d": 23,
+      "total_stars": 47795,
+      "open_issues": 33436,
+      "languages": [
+        "Python",
+        "HTML",
+        "C++",
+        "Markdown",
+        "LLVM",
+        "SCSS"
+      ],
+      "last_push": "2026-12-15T07:03:44+00:00",
+      "good_first_issues_open": 324,
+      "merged_prs_90d": 18755,
+      "starter_issues": [
+        {
+          "title": "[X86][AXV512] vXptr compressstore is scalarized",
+          "url": "https://github.com/llvm/llvm-project/issues/252051",
+          "repo": "llvm/llvm-project",
+          "created_at": "2026-12-13T15:06:47Z",
+          "comments": 6,
+          "labels": [
+            "good first issue",
+            "backend:X86",
+            "missed-optimization"
+          ]
+        },
+        {
+          "title": "[X86] VPMOV*2M / VPMOVM2* instructions are scheduled as cheap reg-reg moves",
+          "url": "https://github.com/llvm/llvm-project/issues/251048",
+          "repo": "llvm/llvm-project",
+          "created_at": "2026-12-10T15:51:03Z",
+          "comments": 11,
+          "labels": [
+            "good first issue",
+            "backend:X86",
+            "backend:X86 Scheduler+Cost Models"
+          ]
+        },
+        {
+          "title": "[X86][GlobalISel] Handle legal G_ABS vector types",
+          "url": "https://github.com/llvm/llvm-project/issues/250584",
+          "repo": "llvm/llvm-project",
+          "created_at": "2026-12-09T12:05:54Z",
+          "comments": 7,
+          "labels": [
+            "good first issue",
+            "backend:X86",
+            "llvm:globalisel"
+          ]
+        },
+        {
+          "title": "[libc][math] Adds modf function for float80",
+          "url": "https://github.com/llvm/llvm-project/issues/249803",
+          "repo": "llvm/llvm-project",
+          "created_at": "2026-12-07T15:57:32Z",
+          "comments": 2,
+          "labels": [
+            "good first issue",
+            "libc"
+          ]
+        },
+        {
+          "title": "[SelectionDAG] poor performance of `llvm.pdep` and `llvm.pext` beyond native word size",
+          "url": "https://github.com/llvm/llvm-project/issues/249477",
+          "repo": "llvm/llvm-project",
+          "created_at": "2026-12-06T19:36:14Z",
+          "comments": 4,
+          "labels": [
+            "enhancement",
+            "good first issue",
+            "missed-optimization",
+            "llvm:SelectionDAG"
+          ]
+        },
+        {
+          "title": "[InstCombine][X86] Handle basic DPPS/D simplifyDemandedVectorEltsIntrinsic folds in X86InstCombineIntrinsic.cpp",
+          "url": "https://github.com/llvm/llvm-project/issues/248993",
+          "repo": "llvm/llvm-project",
+          "created_at": "2026-12-04T17:30:38Z",
+          "comments": 11,
+          "labels": [
+            "good first issue",
+            "backend:X86",
+            "llvm:instcombine"
+          ]
+        },
+        {
+          "title": "[InstCombine][X86] Handle basic PSIGN folds in X86InstCombineIntrinsic.cpp",
+          "url": "https://github.com/llvm/llvm-project/issues/248987",
+          "repo": "llvm/llvm-project",
+          "created_at": "2026-12-04T17:20:26Z",
+          "comments": 1,
+          "labels": [
+            "good first issue",
+            "backend:X86",
+            "llvm:instcombine"
+          ]
+        },
+        {
+          "title": "[X86][GlobalISel] Add initial vXi16 G_SMULH/G_UMULH handling",
+          "url": "https://github.com/llvm/llvm-project/issues/248395",
+          "repo": "llvm/llvm-project",
+          "created_at": "2026-12-03T11:12:06Z",
+          "comments": 4,
+          "labels": [
+            "good first issue",
+            "backend:X86",
+            "llvm:globalisel"
+          ]
+        },
+        {
+          "title": "[AArch64] Misaligned nontemporal load/store lower to LDNP/STNP with -strict-align enabled",
+          "url": "https://github.com/llvm/llvm-project/issues/245953",
+          "repo": "llvm/llvm-project",
+          "created_at": "2026-11-25T10:15:28Z",
+          "comments": 4,
+          "labels": [
+            "good first issue",
+            "backend:AArch64",
+            "miscompilation"
+          ]
+        },
+        {
+          "title": "[libc] FreeBSD CI runner OOM-killed (exit 137) on large libc PRs",
+          "url": "https://github.com/llvm/llvm-project/issues/245851",
+          "repo": "llvm/llvm-project",
+          "created_at": "2026-11-25T02:34:14Z",
+          "comments": 15,
+          "labels": [
+            "good first issue",
+            "libc"
+          ]
+        },
+        {
+          "title": "[clang] add __builtin_elementwise_mulh",
+          "url": "https://github.com/llvm/llvm-project/issues/243467",
+          "repo": "llvm/llvm-project",
+          "created_at": "2026-11-17T13:01:41Z",
+          "comments": 7,
+          "labels": [
+            "enhancement",
+            "good first issue",
+            "clang:frontend"
+          ]
+        },
+        {
+          "title": "[X86][AVX10.2] improve llvm.fptoui.sat and llvm.fptosi.sat (scalar+vector) avx10.2 codegen",
+          "url": "https://github.com/llvm/llvm-project/issues/243395",
+          "repo": "llvm/llvm-project",
+          "created_at": "2026-11-17T09:07:39Z",
+          "comments": 4,
+          "labels": [
+            "good first issue",
+            "backend:X86",
+            "missed-optimization"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "name": "Neovim",
+    "gsoc_slug": "neovim",
+    "github": "neovim",
+    "bucket": "systems",
+    "tagline": "hyperextensible Vim-based text editor",
+    "website": "https://neovim.io/",
+    "tech_tags": [
+      "Zig",
+      "c",
+      "lua"
+    ],
+    "topic_tags": [
+      "ai",
+      "editor",
+      "text-editor"
+    ],
+    "gsoc_years": [
+      2025,
+      2026
+    ],
+    "projects_latest_year": 2026,
+    "recent_projects": [
+      "Support WASM as a Neovim Build Target",
+      "Restore `:terminal` Buffers After Restart"
+    ],
+    "alumni_recent": 5,
+    "github_stats": {
+      "fetched_at": "2026-12-15T07:05:30.576413+00:00",
+      "public_repos": 30,
+      "active_repos_30d": 9,
+      "active_repos_90d": 9,
+      "total_stars": 123196,
+      "open_issues": 1813,
+      "languages": [
+        "Vim Script",
+        "Lua",
+        "TypeScript",
+        "HTML",
+        "Shell",
+        "C"
+      ],
+      "last_push": "2026-12-15T05:27:51+00:00",
+      "good_first_issues_open": 0,
+      "merged_prs_90d": 759,
+      "starter_issues": []
+    }
+  },
+  {
+    "name": "PostgreSQL",
+    "gsoc_slug": "postgresql",
+    "github": "postgres",
+    "bucket": "systems",
+    "tagline": "The Most Advanced Open Source Relational Database",
+    "website": "https://postgresql.org",
+    "tech_tags": [
+      "c",
+      "go",
+      "javascript",
+      "postgresql",
+      "python"
+    ],
+    "topic_tags": [
+      "Benchmark",
+      "database",
+      "sql",
+      "ui",
+      "web"
+    ],
+    "gsoc_years": [
+      2024,
+      2025,
+      2026
+    ],
+    "projects_latest_year": 2026,
+    "recent_projects": [
+      "pgagroal: Advanced security",
+      "pgmoneta: WAL & MCP",
+      "Historic Data for pgexporter",
+      "pgmoneta: Storage engines",
+      "pgmoneta Non-blocking IO, MCP and AI infrastructure",
+      "B-tree Index Bloat Reduction (Page Merge)"
+    ],
+    "alumni_recent": 18,
+    "github_stats": {
+      "fetched_at": "2026-12-15T07:05:38.919477+00:00",
+      "public_repos": 6,
+      "active_repos_30d": 6,
+      "active_repos_90d": 6,
+      "total_stars": 23347,
+      "open_issues": 16,
+      "languages": [
+        "C",
+        "HTML",
+        "Python"
+      ],
+      "last_push": "2026-12-15T07:02:43+00:00",
+      "good_first_issues_open": 0,
+      "merged_prs_90d": 13,
+      "starter_issues": []
+    }
+  },
+  {
+    "name": "FFmpeg",
+    "gsoc_slug": "ffmpeg",
+    "github": "FFmpeg",
+    "bucket": "systems",
+    "tagline": "Record, convert and stream audio & video",
+    "website": "https://ffmpeg.org/",
+    "tech_tags": [
+      "asm",
+      "c",
+      "git"
+    ],
+    "topic_tags": [
+      "audio",
+      "multimedia",
+      "subtitles",
+      "video"
+    ],
+    "gsoc_years": [
+      2024,
+      2025,
+      2026
+    ],
+    "projects_latest_year": 2026,
+    "recent_projects": [
+      "Modernizing LibTorch Backend with Zero Copy and Batching",
+      "Improve WHIP(WebRTC-HTTP Ingest Protocol) Support",
+      "WebRTC-HTTP Egress Protocol (WHEP)"
+    ],
+    "alumni_recent": 13,
+    "github_stats": {
+      "fetched_at": "2026-12-15T07:05:46.824771+00:00",
+      "public_repos": 9,
+      "active_repos_30d": 3,
+      "active_repos_90d": 4,
+      "total_stars": 82864,
+      "open_issues": 16,
+      "languages": [
+        "C",
+        "Shell",
+        "Less"
+      ],
+      "last_push": "2026-12-15T00:06:45+00:00",
+      "good_first_issues_open": 0,
+      "merged_prs_90d": 3,
+      "starter_issues": []
+    }
+  },
+  {
+    "name": "GNOME Foundation",
+    "gsoc_slug": "gnome-foundation",
+    "github": "GNOME",
+    "bucket": "systems",
+    "tagline": "A diverse and sustainable free software desktop.",
+    "website": "https://gnome.org",
+    "tech_tags": [
+      "Flatpak",
+      "c",
+      "gtk",
+      "linux",
+      "rust"
+    ],
+    "topic_tags": [
+      "apps",
+      "desktop",
+      "graphics",
+      "open source",
+      "operating systems"
+    ],
+    "gsoc_years": [
+      2024,
+      2025,
+      2026
+    ],
+    "projects_latest_year": 2026,
+    "recent_projects": [
+      "Add Debug Adapter Protocol Support to GJS",
+      "Recover from GPU Resets",
+      "Gitg moving to GTK4",
+      "Implementing App Uninstallation in the GNOME Shell App Grid",
+      "Pitivi Timeline Ruler: Native GTK4/Rust Rewrite",
+      "Laureen Caliman Vocab Style Puzzles to GNOME Crosswords"
+    ],
+    "alumni_recent": 19,
+    "github_stats": {
+      "fetched_at": "2026-12-15T07:05:54.256310+00:00",
+      "public_repos": 320,
+      "active_repos_30d": 100,
+      "active_repos_90d": 100,
+      "total_stars": 21121,
+      "open_issues": 0,
+      "languages": [
+        "C",
+        "Python",
+        "Vala",
+        "Rust",
+        "JavaScript",
+        "C++"
+      ],
+      "last_push": "2026-12-15T06:47:45+00:00",
+      "good_first_issues_open": 0,
+      "merged_prs_90d": 0,
+      "starter_issues": []
+    }
+  },
+  {
+    "name": "KDE Community",
+    "gsoc_slug": "kde-community",
+    "github": "KDE",
+    "bucket": "systems",
+    "tagline": "Control your digital life",
+    "website": "https://kde.org/",
+    "tech_tags": [
+      "c++",
+      "data structures",
+      "qml",
+      "qt"
+    ],
+    "topic_tags": [
+      "applications",
+      "desktop environment",
+      "education",
+      "science"
+    ],
+    "gsoc_years": [
+      2024,
+      2025,
+      2026
+    ],
+    "projects_latest_year": 2026,
+    "recent_projects": [
+      "Marknote - Block Editor",
+      "Create tournaments and a player ranking system for Mankala",
+      "Building join.kde.org as the primary contributor entry point",
+      "Implement Rich Text",
+      "Redesigning the translation memory tab",
+      "Improving Effect Widgets for Kdenlive"
+    ],
+    "alumni_recent": 33,
+    "github_stats": {
+      "fetched_at": "2026-12-15T07:06:02.659354+00:00",
+      "public_repos": 1233,
+      "active_repos_30d": 100,
+      "active_repos_90d": 100,
+      "total_stars": 28571,
+      "open_issues": 0,
+      "languages": [
+        "C++",
+        "QML",
+        "Python",
+        "C",
+        "Rust",
+        "Kotlin"
+      ],
+      "last_push": "2026-12-15T07:00:32+00:00",
+      "good_first_issues_open": 0,
+      "merged_prs_90d": 0,
+      "starter_issues": []
+    }
+  },
+  {
+    "name": "Blender Foundation",
+    "gsoc_slug": "blender-foundation",
+    "github": "blender",
+    "bucket": "systems",
+    "tagline": "The Freedom to Create",
+    "website": "https://www.blender.org",
+    "tech_tags": [
+      "c",
+      "c++",
+      "opengl",
+      "python",
+      "vulkan"
+    ],
+    "topic_tags": [
+      "3d",
+      "animation",
+      "games",
+      "graphics",
+      "rendering"
+    ],
+    "gsoc_years": [
+      2024,
+      2025,
+      2026
+    ],
+    "projects_latest_year": 2026,
+    "recent_projects": [
+      "General Brush Engine Improvements",
+      "OpenTimelineIO Support in VSE",
+      "Modeling: Improved Edge Loop Editing",
+      "Compositor: New Nodes from Geometry Nodes",
+      "Improved Mesh Smoothing for Blender",
+      "MaterialX Shader Authoring in Blender"
+    ],
+    "alumni_recent": 22,
+    "github_stats": {
+      "fetched_at": "2026-12-15T07:06:11.263975+00:00",
+      "public_repos": 21,
+      "active_repos_30d": 5,
+      "active_repos_90d": 6,
+      "total_stars": 24371,
+      "open_issues": 0,
+      "languages": [
+        "C++"
+      ],
+      "last_push": "2026-12-15T05:30:50+00:00",
+      "good_first_issues_open": 0,
+      "merged_prs_90d": 6,
+      "starter_issues": []
+    }
+  },
+  {
+    "name": "Ceph",
+    "gsoc_slug": "ceph",
+    "github": "ceph",
+    "bucket": "systems",
+    "tagline": "The Future of Storage",
+    "website": "https://ceph.io/en/",
+    "tech_tags": [
+      "c++",
+      "javascript",
+      "python"
+    ],
+    "topic_tags": [
+      "Software-Defined-Storage",
+      "distributed systems"
+    ],
+    "gsoc_years": [
+      2024,
+      2025,
+      2026
+    ],
+    "projects_latest_year": 2026,
+    "recent_projects": [
+      "Kafka Security Project",
+      "Ceph Dashboard Carbonization and UX Consistency Improvements",
+      "radosgw admin UX and Documentation Improvements"
+    ],
+    "alumni_recent": 11,
+    "github_stats": {
+      "fetched_at": "2026-12-15T07:06:18.758981+00:00",
+      "public_repos": 208,
+      "active_repos_30d": 23,
+      "active_repos_90d": 35,
+      "total_stars": 23742,
+      "open_issues": 699,
+      "languages": [
+        "Python",
+        "Go",
+        "Shell",
+        "C",
+        "HTML",
+        "C++"
+      ],
+      "last_push": "2026-12-15T07:04:03+00:00",
+      "good_first_issues_open": 20,
+      "merged_prs_90d": 2620,
+      "starter_issues": [
+        {
+          "title": "use snapshot getpath instead of constructing the snapshot path",
+          "url": "https://github.com/ceph/ceph-csi/issues/6609",
+          "repo": "ceph/ceph-csi",
+          "created_at": "2026-09-30T07:29:38Z",
+          "comments": 5,
+          "labels": [
+            "good first issue",
+            "cleanup",
+            "component/cephfs"
+          ]
+        },
+        {
+          "title": "Bug: Filter menu of RunList overlaps input fields after hiding columns",
+          "url": "https://github.com/ceph/pulpito-ng/issues/99",
+          "repo": "ceph/pulpito-ng",
+          "created_at": "2025-05-14T16:52:48Z",
+          "comments": 2,
+          "labels": [
+            "bug",
+            "good first issue"
+          ]
+        },
+        {
+          "title": "[UX-Enhancement] Create Show Description Button in Jobs Page",
+          "url": "https://github.com/ceph/pulpito-ng/issues/98",
+          "repo": "ceph/pulpito-ng",
+          "created_at": "2025-05-14T16:38:13Z",
+          "comments": 3,
+          "labels": [
+            "good first issue"
+          ]
+        },
+        {
+          "title": "Sort runs on queue page by priority in addition to scheduled time",
+          "url": "https://github.com/ceph/pulpito-ng/issues/97",
+          "repo": "ceph/pulpito-ng",
+          "created_at": "2025-04-15T17:48:04Z",
+          "comments": 0,
+          "labels": [
+            "good first issue"
+          ]
+        },
+        {
+          "title": "Show job priority",
+          "url": "https://github.com/ceph/pulpito-ng/issues/96",
+          "repo": "ceph/pulpito-ng",
+          "created_at": "2025-04-15T17:47:28Z",
+          "comments": 0,
+          "labels": [
+            "good first issue"
+          ]
+        },
+        {
+          "title": "Add priority column",
+          "url": "https://github.com/ceph/pulpito-ng/issues/93",
+          "repo": "ceph/pulpito-ng",
+          "created_at": "2025-03-18T21:55:06Z",
+          "comments": 0,
+          "labels": [
+            "feature",
+            "good first issue",
+            "help wanted"
+          ]
+        },
+        {
+          "title": "Feature request: toggle to change UTC to local time",
+          "url": "https://github.com/ceph/pulpito-ng/issues/92",
+          "repo": "ceph/pulpito-ng",
+          "created_at": "2025-03-06T12:01:59Z",
+          "comments": 2,
+          "labels": [
+            "feature",
+            "good first issue"
+          ]
+        },
+        {
+          "title": "Delete GH_USER cookie ",
+          "url": "https://github.com/ceph/teuthology-api/issues/70",
+          "repo": "ceph/teuthology-api",
+          "created_at": "2024-09-13T14:46:55Z",
+          "comments": 4,
+          "labels": [
+            "good first issue"
+          ]
+        },
+        {
+          "title": "Disable github authentication for dev setup",
+          "url": "https://github.com/ceph/teuthology-api/issues/66",
+          "repo": "ceph/teuthology-api",
+          "created_at": "2024-08-05T14:53:31Z",
+          "comments": 0,
+          "labels": [
+            "good first issue",
+            "authentication"
+          ]
+        },
+        {
+          "title": "Feature: Allow headless apps to authenticate  ",
+          "url": "https://github.com/ceph/teuthology-api/issues/65",
+          "repo": "ceph/teuthology-api",
+          "created_at": "2024-07-12T11:39:27Z",
+          "comments": 1,
+          "labels": [
+            "feature",
+            "good first issue"
+          ]
+        },
+        {
+          "title": "Feature: rerun button on Run page",
+          "url": "https://github.com/ceph/pulpito-ng/issues/78",
+          "repo": "ceph/pulpito-ng",
+          "created_at": "2024-07-09T07:58:26Z",
+          "comments": 2,
+          "labels": [
+            "feature",
+            "good first issue"
+          ]
+        },
+        {
+          "title": "routing: dot in url gives 404 not found",
+          "url": "https://github.com/ceph/pulpito-ng/issues/71",
+          "repo": "ceph/pulpito-ng",
+          "created_at": "2024-01-26T07:02:47Z",
+          "comments": 13,
+          "labels": [
+            "bug",
+            "good first issue"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "name": "QEMU",
+    "gsoc_slug": "qemu",
+    "github": "qemu",
+    "bucket": "systems",
+    "tagline": "Open source machine emulator and virtualizer",
+    "website": "https://qemu.org/",
+    "tech_tags": [
+      "c",
+      "linux",
+      "python",
+      "rust"
+    ],
+    "topic_tags": [
+      "compiler",
+      "emulator",
+      "hypervisor",
+      "kernel",
+      "systems programming"
+    ],
+    "gsoc_years": [
+      2025,
+      2026
+    ],
+    "projects_latest_year": 2026,
+    "recent_projects": [
+      "Observability Support for COCONUT-SVSM",
+      "USB Device Redirection for qemu-rdp",
+      "Support X86 Process Context Identifiers (PCID) in COCONUT-SVSM",
+      "Fast Snapshot Load for QEMU"
+    ],
+    "alumni_recent": 9,
+    "github_stats": {
+      "fetched_at": "2026-12-15T07:06:27.659146+00:00",
+      "public_repos": 28,
+      "active_repos_30d": 10,
+      "active_repos_90d": 11,
+      "total_stars": 14586,
+      "open_issues": 8,
+      "languages": [
+        "C",
+        "Python",
+        "CSS"
+      ],
+      "last_push": "2026-12-15T06:35:38+00:00",
+      "good_first_issues_open": 0,
+      "merged_prs_90d": 0,
+      "starter_issues": []
+    }
+  }
+]
